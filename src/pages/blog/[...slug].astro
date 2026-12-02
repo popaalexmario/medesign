@@ -113,7 +113,7 @@ const jsonLd = [
 
   <article class="section-padding bg-white">
     <div class="container max-w-3xl">
-      {post.data.image && (
+      {post.data.image && !post.data.imageCredit && (
         <img
           src={post.data.image}
           alt={post.data.imageAlt ?? post.data.title}
@@ -121,6 +121,22 @@ const jsonLd = [
           width="768"
           height="400"
         />
+      )}
+      {post.data.image && post.data.imageCredit && (
+        <figure class="mb-8">
+          <img
+            src={post.data.image}
+            alt={post.data.imageAlt ?? post.data.title}
+            class="w-full rounded-2xl object-cover max-h-[400px]"
+            width="768"
+            height="400"
+          />
+          <figcaption class="mt-2 text-xs text-steel-500 italic">
+            {post.data.imageCredit.caption && <>{post.data.imageCredit.caption} </>}
+            Foto: <a href={post.data.imageCredit.source} class="underline" rel="noopener" target="_blank">{post.data.imageCredit.author}</a>,
+            licență <a href={post.data.imageCredit.licenseUrl} class="underline" rel="noopener license" target="_blank">{post.data.imageCredit.license}</a>, Wikimedia Commons.
+          </figcaption>
+        </figure>
       )}
 
       {toc.length > 2 && (

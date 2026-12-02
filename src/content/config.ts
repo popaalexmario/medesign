@@ -10,6 +10,16 @@ const blog = defineCollection({
     category: z.enum(['Ghiduri', 'Tehnic', 'Legislație', 'Studii de caz']),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
+    // Pentru coperte luate de pe Wikimedia Commons: apare sub poză.
+    imageCredit: z
+      .object({
+        caption: z.string().optional(),
+        author: z.string(),
+        source: z.string().url(),
+        license: z.string(),
+        licenseUrl: z.string().url(),
+      })
+      .optional(),
     keywords: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),

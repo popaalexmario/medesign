@@ -63,7 +63,8 @@ fără copertă nu se publică.
 
 **Fotografii de pe net.** Doar Wikimedia Commons cu licență liberă (CC0, CC BY,
 CC BY-SA), verificată pe pagina fișierului. Sub poză: autorul și licența, cu
-link. Se stochează în `public/img/blog/foto/`, webp ~1100px. API-ul Commons
+link. Când fotografia e copertă, atribuirea merge în `imageCredit` din frontmatter
+(apare sub copertă). Se stochează în `public/img/blog/foto/`, webp ~1100px. API-ul Commons
 limitează des cererile din container; paginile fișierelor se pot citi cu WebFetch.
 
 Paginile de serviciu și cele de zonă se generează din fișierele de date. Când
@@ -268,11 +269,15 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 10.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 14.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
-  regularizare pas cu pas, drumuri în ansambluri, contractul de proiectare.
+  regularizare pas cu pas, drumuri în ansambluri, contractul de proiectare. Seria a patra
+  (11.12–14.12): parc fotovoltaic (drumuri), gardul la stradă, clasa de consecințe pentru
+  investiții private, avizul de gospodărire a apelor (Legea 107/1996 art. 30, 48, 50, 53).
+  Urmează 15–18.12 (tehnice, din normativele de pe PC-ul lui Mario): dimensiuni parcare,
+  locuri pentru persoane cu dizabilități, structură rutieră pentru camioane, pantele accesului.
 
 ## Surse online
 

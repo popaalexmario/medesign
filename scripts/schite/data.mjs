@@ -512,4 +512,71 @@ export const DIAGRAMS = [
       ['Asigurare RC', 'Polița de răspundere profesională (art. 570)'],
     ],
   },
+  {
+    file: 'parc-fotovoltaic-catuc', kind: 'columns',
+    title: 'Parc fotovoltaic: ce spune CATUC, ce rămâne de proiectat',
+    subtitle: 'CATUC, art. 252, 299, 440 și anexa nr. 6',
+    cols: [
+      { head: 'Ce prevede Codul', color: '#1e3a5f', rows: [
+        'Extravilan: fără o nouă documentație de urbanism (art. 252 lit. i))',
+        'Intravilan, fără autoconsum: PUD',
+        'Foraje geotehnice fără documentație nouă (lit. d))',
+        'Clasa CC1, fără verificare tehnică (art. 440)',
+      ] },
+      { head: 'Ce rămâne de proiectat', color: '#d97706', rows: [
+        'Accesul din drumul public',
+        'Drumul de acces până la parc',
+        'Drumuri interioare și platforme',
+        'Preluarea apei de pe rânduri',
+      ] },
+    ],
+    footer: 'Prosumatorii (autoconsum) intră la lucrările fără formalitate, art. 299 alin. (2) pct. 13.',
+  },
+  {
+    file: 'imprejmuire-regim-catuc', kind: 'table',
+    title: 'Gardul: ce regim are lucrarea',
+    subtitle: 'CATUC, art. 294 și 299; OG nr. 43/1997, art. 46',
+    widths: [1.6, 2.2],
+    head: ['Lucrarea', 'Regimul'],
+    rows: [
+      ['Reparație, aceeași formă și materiale', 'Fără formalitate (art. 299 alin. (2))'],
+      ['Gard nou în locul celui existent', 'Notificare, după regulamentul de urbanism (art. 294)'],
+      { cells: ['Gard nou unde nu era', 'Se lămurește la urbanism, înainte'], hi: true },
+      ['Gard sau poartă în zona drumului', 'Acordul și autorizația administratorului drumului'],
+    ],
+  },
+  {
+    file: 'clase-consecinte-privat', kind: 'columns',
+    title: 'Clasa de consecințe: exemple din anexa nr. 6',
+    subtitle: 'CATUC, art. 370 și anexa nr. 6 (extras)',
+    cols: [
+      { head: 'CC1 (fosta categorie D)', color: '#1e3a5f', rows: [
+        'Construcții industriale mai mici',
+        'Construcții agricole cu acces limitat',
+        'Poduri mici, podețe',
+        'Centrale eoliene și fotovoltaice',
+        'Ramblee, amenajări peisagistice',
+      ] },
+      { head: 'CC2 (fosta categorie C)', color: '#d97706', rows: [
+        'Construcții industriale mari sau periculoase',
+        'Centre comerciale parter, sub 1.000 persoane',
+        'Stații de alimentare cu carburant',
+        'Drumuri',
+      ] },
+    ],
+    footer: 'CC1: fără verificare tehnică, răspunderea e a proiectantului (art. 440 alin. (3)).',
+  },
+  {
+    file: 'aviz-gospodarire-ape', kind: 'steps', cols: 1,
+    title: 'Când poate apărea avizul de gospodărire a apelor',
+    subtitle: 'CATUC, art. 171 și 266; Legea apelor, art. 30, 48, 50 și 53',
+    steps: [
+      { t: 'Terenul e lângă un curs de apă sau în albia majoră', s: 'Legea apelor, art. 30 alin. (2)' },
+      { t: 'Apa de pe platformă se descarcă într-un curs de apă', s: 'canalizare și evacuare, art. 48 lit. c)' },
+      { t: 'Accesul traversează un curs de apă', s: 'traversări, art. 48 lit. e)' },
+      { t: 'Consolidări de mal sau lucrări pe versanți', s: 'art. 48 lit. d)' },
+      { t: 'Avizul se cere prin certificatul de urbanism', s: 'CATUC, art. 266 alin. (2) lit. h)', hi: true },
+    ],
+    footer: 'Valabil 2 ani dacă execuția nu a început (Legea apelor, art. 53 alin. (1)).',
+  },
 ];

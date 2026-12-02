@@ -214,4 +214,40 @@ export const scenes = {
       <path d="M600 500c30-40 50 20 80-10s40-20 60 0" ${s(Y, 4)}/>
       <path d="M900 200l-120 200-8 40 32-24 120-200z" ${s(Y, 4)}/>`,
   },
+  'gard-la-strada-imprejmuire-autorizatie': {
+    alt: 'Ilustrație: gard la stradă cu poartă, limita proprietății și marginea drumului public',
+    svg: `
+      <path d="M80 470h1040M80 560h1040" ${s(L, 4)}/>
+      <path d="M80 515h1040" stroke="${W}" stroke-width="3" stroke-dasharray="30 26" fill="none"/>
+      <path d="M80 400h1040" ${s(Y, 3)} stroke-dasharray="14 10"/>
+      <path d="M120 380h360M720 380h360M120 250h360M720 250h360" ${s(L, 4)}/>
+      ${[120, 180, 240, 300, 360, 420, 480, 720, 780, 840, 900, 960, 1020, 1080].map((x) => `<path d="M${x} 390v-160" ${s(L, 4)}/>`).join('')}
+      <path d="M480 390v-190M720 390v-190" ${s(Y, 6)}/>
+      <path d="M490 380h220v-150h-220z" ${s(M, 3)}/><path d="M490 380l220-150M490 230l220 150" ${s(M, 2)}/>
+`,
+  },
+  'clasa-de-consecinte-investitie-privata-hala-platforma': {
+    alt: 'Ilustrație: hală, platformă și drum de acces, cu trei trepte crescătoare de consecințe',
+    svg: `
+      <path d="M100 480h1000" ${s(L, 4)}/>
+      <rect x="160" y="300" width="380" height="180" ${s(L, 5)}/><path d="M150 300l200-70 200 70" ${s(L, 5)}/>
+      <path d="M230 480v-90h90v90" ${s(M, 3)}/>
+      <path d="M540 480h240" ${s(M, 3)}/>
+      <path d="M560 450h200" ${s(M, 2)} stroke-dasharray="12 10"/>
+      <rect x="820" y="380" width="70" height="100" ${s(Y, 5)}/>
+      <rect x="910" y="300" width="70" height="180" ${s(Y, 5)}/>
+      <rect x="1000" y="200" width="70" height="280" ${s(L, 4)} stroke-dasharray="10 8"/>`,
+  },
+  'aviz-gospodarire-ape-platforma-curs-de-apa': {
+    alt: 'Ilustrație: platformă lângă un curs de apă, cu descărcarea apei pluviale în albie',
+    svg: `
+      <path d="M100 320h520l40 20" ${s(L, 6)}/>
+      <path d="M100 320v80h560" ${s(M, 2)}/>
+      ${[180, 300, 420, 540, 760, 900, 1020].map((x, i) => `<path d="M${x} ${150 + (i % 3) * 30}l-18 40" ${s(L, 3)}/>`).join('')}
+      <path d="M660 340c40 60 60 120 120 140h180c60-20 80-80 120-140" ${s(L, 5)}/>
+      <path d="M740 450c50 14 100 14 150 0s80-14 120 0M790 472c40 8 80 8 120 0" ${s(Y, 4)}/>
+      <path d="M560 330c40 0 70 30 90 70" ${s(Y, 4)} stroke-dasharray="10 10"/>
+      <path d="M640 380l12 22 18-14" ${s(Y, 4)}/>
+      <path d="M1080 340l60-20" ${s(L, 6)}/>`,
+  },
 };
