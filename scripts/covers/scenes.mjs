@@ -250,4 +250,25 @@ export const scenes = {
       <path d="M640 380l12 22 18-14" ${s(Y, 4)}/>
       <path d="M1080 340l60-20" ${s(L, 6)}/>`,
   },
+  'dimensiuni-loc-parcare-alei-np-24-2022': {
+    alt: 'Ilustrație: parcare la 90 de grade văzută de sus, cu locuri marcate, alee și cote',
+    svg: `
+      ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M${260 + i * 110} 110v170M${260 + i * 110} 360v170" ${s(L, 4)}/>`).join('')}
+      <path d="M260 110h660M260 530h660" ${s(L, 4)}/>
+      <path d="M180 320h840" ${s(W, 2)} stroke-dasharray="18 14"/>
+      <path d="M150 290h900M150 350h900" ${s(M, 2)}/>
+      <rect x="485" y="140" width="60" height="110" rx="10" ${s(Y, 4)}/>
+      <path d="M260 90h110M260 80v20M370 80v20" ${s(Y, 4)}/>
+      <path d="M960 110v170M950 110h20M950 280h20" ${s(Y, 4)}/>`,
+  },
+  'parcare-camioane-autobuze-dimensiuni-np-24-2022': {
+    alt: 'Ilustrație: platformă cu camioane articulate parcate oblic și traiectoria de viraj',
+    svg: `
+      <rect x="120" y="100" width="960" height="440" rx="10" ${s(M, 3)}/>
+      ${[0, 1, 2, 3].map((i) => `<path d="M${300 + i * 150} 120l-120 140" ${s(L, 4)}/>`).join('')}
+      ${[0, 1, 2].map((i) => `<rect x="0" y="0" width="34" height="150" rx="4" transform="translate(${330 + i * 150} 118) rotate(40)" ${s(L, 3)}/>`).join('')}
+      <path d="M180 470h560c140 0 200-60 200-200V180" ${s(Y, 5)} stroke-dasharray="16 12"/>
+      <path d="M925 200l15-25 15 25" ${s(Y, 5)}/>
+      <path d="M940 470l-80-80" ${s(Y, 3)}/><path d="M850 380h20v20" ${s(Y, 3)}/>`,
+  },
 };

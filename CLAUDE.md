@@ -146,6 +146,10 @@ eroare se vede.
   inginerești de interes local/județean (art. 316 alin. (3)).
 - Termene: CU lucrări inginerești 15 zile lucrătoare (art. 258), AC 30 zile
   (art. 273), 15 zile la infrastructură de transport (art. 334).
+- **NP 24-2022** (parcaje), Ordinul MDLPA nr. 172/2023, M. Of. nr. 110 bis din 08.02.2023,
+  în vigoare 10.03.2023. A încetat NP 24-1997 și prevederile tehnice din P 132-93 despre
+  parcajele de autoturisme. Loc autoturism min. 2,50 m lățime (tabel 6.1); vehicule grele
+  pct. 6.3 / tabel 6.5. Text oficial: PDF pe mdlpa.ro (curl eșuează din container, Firecrawl merge).
 - STAS 3221-86 anulat 31.07.2018. Pentru poduri existente se aplică
   Metodologia din 20.09.2022 (M. Of. nr. 988 bis): convoaie vechi clasa E +
   verificare după Eurocoduri.
@@ -269,15 +273,18 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 14.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 16.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
   regularizare pas cu pas, drumuri în ansambluri, contractul de proiectare. Seria a patra
   (11.12–14.12): parc fotovoltaic (drumuri), gardul la stradă, clasa de consecințe pentru
   investiții private, avizul de gospodărire a apelor (Legea 107/1996 art. 30, 48, 50, 53).
-  Urmează 15–18.12 (tehnice, din normativele de pe PC-ul lui Mario): dimensiuni parcare,
-  locuri pentru persoane cu dizabilități, structură rutieră pentru camioane, pantele accesului.
+  15.12 dimensiuni parcare autoturisme, 16.12 parcare camioane (ambele NP 24-2022).
+  Amânate până la acces la normative: locuri pentru persoane cu dizabilități (NP 051-2012,
+  PDF-ul public e scanat), structura rutieră pentru platforme cu camioane (PD 177 / AND,
+  nepublicate gratuit). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
+  (Remote Control listează doar „2025” și „07 CLAUDE”, ambele indisponibile).
 
 ## Surse online
 
