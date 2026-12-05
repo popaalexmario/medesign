@@ -155,6 +155,14 @@ eroare se vede.
   de șosea și pasarele): α = 1,0 „dacă nu se menționează altfel” (4.3.2(3)), alte valori doar
   cu studii de trafic. Valorile LM1–LM4 sunt în standardul de bază, pe care nu-l avem.
   Normativele încărcate de Mario în conversație se citesc din /root/.claude/uploads/.
+- NP 051-2012: Ordinul MDRAP nr. 189/2013, M. Of. nr. 121 bis din 05.03.2013. Parcare: 4% din
+  locuri, min. 2, sub 50 m de intrare, loc 3,70 x 5,40 (2,50 + bandă 1,20) (IV.6). Rampe: trotuar max
+  5% long. / 2% transv. (IV.2.3), trotuar-carosabil 8% rec., max 15%, max 20 cm (IV.3.1), clădire
+  5–8% peste 20 cm, 10 m la 5% / 6 m la 8%, podest 1,50 (V.5.2–V.5.3).
+- NP 124:2010 nu se aplică pământului armat (pct. I.3, trimite la GP 093-2006). Ziduri: lunecare,
+  răsturnare, capacitate portantă, stabilitate generală (VI.2.2–VI.2.6).
+- Pasarele: SR EN 1990/A1:2006, A2.4.3.2 (0,7 / 0,2 / 0,4 m/s²; 5 Hz / 2,5 Hz). Anexa națională
+  SR EN 1990/NA:2006 e doar pentru clădiri; pentru poduri există SR EN 1990/A1/NA:2009 (nu o avem).
 - STAS 3221-86 anulat 31.07.2018. Pentru poduri existente se aplică
   Metodologia din 20.09.2022 (M. Of. nr. 988 bis): convoaie vechi clasa E +
   verificare după Eurocoduri.
@@ -278,7 +286,7 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 17.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 19.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
@@ -286,10 +294,9 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
   (11.12–14.12): parc fotovoltaic (drumuri), gardul la stradă, clasa de consecințe pentru
   investiții private, avizul de gospodărire a apelor (Legea 107/1996 art. 30, 48, 50, 53).
   15.12 dimensiuni parcare autoturisme, 16.12 parcare camioane (ambele NP 24-2022),
-  17.12 convoaie STAS 3221 vs anexa națională SR EN 1991-2 (pod nou).
-  Amânate până la acces la normative: locuri pentru persoane cu dizabilități (NP 051-2012,
-  PDF-ul public e scanat), structura rutieră pentru platforme cu camioane (PD 177 / AND,
-  nepublicate gratuit). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
+  17.12 convoaie STAS 3221 vs anexa națională SR EN 1991-2 (pod nou), 18.12 rampe pietonale,
+  19.12 locuri de parcare pentru persoane cu handicap (ambele NP 051-2012).
+  Amânat: structura rutieră pentru platforme cu camioane (NP 116-2004 primit, scanat, 210 pag.). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
   (Remote Control listează doar „2025” și „07 CLAUDE”, ambele indisponibile).
 
 ## Surse online

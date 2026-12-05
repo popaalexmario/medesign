@@ -280,5 +280,26 @@ export const scenes = {
       ${[240, 520, 800].map((x) => `<rect x="${x}" y="240" width="160" height="60" rx="6" ${s(L, 3)}/><circle cx="${x + 30}" cy="315" r="14" ${s(L, 3)}/><circle cx="${x + 110}" cy="315" r="14" ${s(L, 3)}/><circle cx="${x + 140}" cy="315" r="14" ${s(L, 3)}/>`).join('')}
       ${[310, 590, 870].map((x) => `<path d="M${x} 130v80M${x - 14} 194l14 18 14-18" ${s(Y, 5)}/>`).join('')}`,
   },
+  'rampe-pietonale-trotuare-pante-np-051': {
+    alt: 'Ilustrație: rampă pietonală cu două tronsoane, podest intermediar și mână curentă, urcând spre o intrare',
+    svg: `
+      <path d="M100 500h200l300-60h150l300-60h50" ${s(L, 6)}/>
+      <path d="M300 450l300-60h150l300-60" ${s(Y, 4)}/>
+      <path d="M300 450v50M600 390v50M750 390v50M1050 330v50" ${s(M, 3)}/>
+      <rect x="1050" y="180" width="120" height="200" ${s(L, 4)}/><path d="M1090 380v-120h40v120" ${s(M, 3)}/>
+      <path d="M380 540h140M380 530v20M520 530v20" ${s(Y, 3)}/>
+      <path d="M620 470h110" ${s(M, 2)} stroke-dasharray="8 8"/>`,
+  },
+  'locuri-parcare-persoane-cu-handicap-np-051': {
+    alt: 'Ilustrație: două locuri de parcare văzute de sus, cu banda de transfer hașurată între ele și cotele locurilor',
+    svg: `
+      <path d="M300 130v380M500 130v380M620 130v380M820 130v380M300 130h520" ${s(L, 4)}/>
+      ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M500 ${170 + i * 50}l120 -40" ${s(Y, 3)}/>`).join('')}
+      <rect x="350" y="200" width="100" height="190" rx="14" ${s(M, 3)}/>
+      <rect x="670" y="200" width="100" height="190" rx="14" ${s(M, 3)}/>
+      <path d="M300 560h200M290 550v20M510 550v20" ${s(Y, 4)}/>
+      <path d="M500 590h120M500 580v20M620 580v20" ${s(Y, 4)}/>
+      <path d="M200 510h800" ${s(M, 2)}/>`,
+  },
 };
 

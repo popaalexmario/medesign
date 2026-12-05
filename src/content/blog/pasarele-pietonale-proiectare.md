@@ -2,6 +2,7 @@
 title: "Pasarele pietonale: de ce o structură ușoară e mai greu de proiectat"
 description: "Vibrațiile din pașii oamenilor, cota față de ape mari, accesul pentru cărucioare și biciclete. Ce decide proiectarea unei pasarele, dincolo de încărcare."
 pubDate: 2026-11-28
+updatedDate: 2026-12-05
 category: "Tehnic"
 image: "/img/blog/cover-pasarela-orava.webp"
 imageAlt: "Pasarelă pietonală suspendată peste râul Orava"
@@ -20,7 +21,7 @@ Cel mai cunoscut caz e Millennium Bridge din Londra, închis la două zile după
 
 *Millennium Bridge, Londra. Foto: [Jan Kameníček](https://commons.wikimedia.org/wiki/File:London_Millennium_Bridge_from_Saint_Paul's.jpg), licență [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), Wikimedia Commons.*
 
-Eurocodul tratează problema în EN 1990, Anexa A2. Confortul pietonilor trebuie verificat dacă frecvența fundamentală a tablierului e sub 5 Hz pe verticală sau sub 2,5 Hz pe orizontală și la torsiune. Pentru vibrațiile laterale, valoarea recomandată a accelerației e de 0,2 m/s² în utilizare normală și 0,4 m/s² în condiții excepționale de aglomerare. Sunt parametri pe care anexa națională îi poate modifica.
+Eurocodul tratează problema în EN 1990, Anexa A2. Confortul pietonilor trebuie verificat dacă frecvența fundamentală a tablierului e sub 5 Hz pe verticală sau sub 2,5 Hz pe orizontală și la torsiune. Valorile maxime recomandate ale accelerației sunt 0,7 m/s² pe verticală, 0,2 m/s² pe orizontală în utilizare normală și 0,4 m/s² în condiții excepționale de aglomerare. Standardul permite ca ele să fie stabilite în anexa națională sau în caietul de sarcini. Pentru poduri și pasarele, anexa națională e un document separat, SR EN 1990:2004/A1:2006/NA:2009, iar valorile din ea au prioritate față de cele recomandate.
 
 Practic, o pasarelă metalică zveltă, cu deschidere mare, aproape sigur trebuie verificată dinamic. Soluțiile sunt rigidizarea, mărirea masei sau amortizoarele. Toate se decid din proiect, nu după ce pasarela e montată.
 
@@ -56,6 +57,6 @@ O pasarelă bună e una pe care nimeni nu o observă. Oamenii trec, nu simt nimi
 
 ---
 
-**Surse.** EN 1990, Anexa A2, clauza A2.4.3.2, criterii de confort pentru pasarele, așa cum sunt rezumate în ghidurile Steel Construction Institute pentru [vibrațiile laterale ale pasarelelor](https://www.newsteelconstruction.com/wp/ad-428-draft-guidance-lateral-and-torsional-vibration-of-half-through-truss-footbridges/). Valorile sunt parametri determinați național; se verifică în anexa națională SR EN 1990/NA.
+**Surse.** SR EN 1990:2004/A1:2006, anexa A2, clauza A2.4.3.2, criterii de confort pentru pietoni. Anexa națională pentru anexa A2: SR EN 1990:2004/A1:2006/NA:2009. Pentru comportarea laterală, ghidurile Steel Construction Institute despre [vibrațiile laterale ale pasarelelor](https://www.newsteelconstruction.com/wp/ad-428-draft-guidance-lateral-and-torsional-vibration-of-half-through-truss-footbridges/).
 
 Imagine de copertă: pasarela peste râul Orava, Dolný Kubín, Slovacia. Foto: [Oto Zapletal](https://commons.wikimedia.org/wiki/File:Footbridge_over_the_Orava_river_in_Dolný_Kubín.jpg), licență [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), Wikimedia Commons.

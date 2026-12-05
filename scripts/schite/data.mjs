@@ -631,5 +631,40 @@ export const DIAGRAMS = [
     ],
     footer: 'Podurile existente se evaluează după Metodologia din 2022 (convoaie clasa E + Eurocoduri).',
   },
+  {
+    file: 'np051-rampe', kind: 'table',
+    title: 'Pante pentru circulația pietonală accesibilă',
+    subtitle: 'NP 051-2012, IV.2.3, IV.3.1, V.5.2 și V.5.3',
+    widths: [1.6, 1.1, 1.6],
+    head: ['Unde', 'Panta', 'Lungimi și podeste'],
+    rows: [
+      ['Trotuar, longitudinal', 'max. 5%', 'peste 5%: se proiectează ca rampă'],
+      ['Trotuar, transversal', 'max. 2%', '-'],
+      ['Rampă trotuar-carosabil (max. 20 cm)', '8% (max. 15%)', 'lățime 1,50 m (min. 1,00 m)'],
+      { cells: ['Rampă acces clădire, peste 20 cm', '5–8%', '10,00 m la 5%, 6,00 m la 8%; podest 1,50 m'], hi: true },
+      ['Rampă acces clădire, sub 20 cm', 'max. 15%', 'lățime rampă min. 1,20 m'],
+    ],
+    footer: 'Exemplu (V.5.3): 90 cm diferență de nivel = 18,00 m de rampă la 5% sau 11,30 m la 8%.',
+  },
+  {
+    file: 'np051-parcare', kind: 'columns',
+    title: 'Locuri de parcare pentru persoane cu handicap',
+    subtitle: 'NP 051-2012, cap. IV, secțiunea 6',
+    cols: [
+      { head: 'Câte și unde', color: '#1e3a5f', rows: [
+        '4% din total, minimum 2 locuri',
+        'Sub 50 m de intrarea principală',
+        'Subteran: primul nivel, lângă ieșire',
+        'Mai multe la sănătate, comerț, recreere',
+      ] },
+      { head: 'Dimensiuni și marcaj', color: '#d97706', rows: [
+        'Loc: 3,70 x 5,40 m',
+        'În perechi: 2 x 2,50 m + bandă comună 1,20 m',
+        'Număr impar: bandă pe ambele laturi',
+        'Simbol pe carosabil + panou P',
+      ] },
+    ],
+    footer: 'La parcare perpendiculară cu spatele spre o zonă pietonală la nivel: lungime 5,00 m.',
+  },
 ];
 

@@ -2,6 +2,7 @@
 title: "Zid de sprijin, gabioane sau pământ armat: ce alegi"
 description: "Cum se alege lucrarea de sprijin la un drum sau la un mal: înălțime, spațiu, teren de fundare, apă. Și de ce un zid corect calculat poate aluneca odată cu versantul."
 pubDate: 2026-11-12
+updatedDate: 2026-12-05
 category: "Tehnic"
 image: "/img/projects/consolidare%20autostrada.jpg"
 imageAlt: "Taluz consolidat în lungul unui terasament rutier în execuție"
@@ -20,7 +21,7 @@ Zidul din beton armat în consolă, cu talpă, folosește greutatea pământului
 
 Gabioanele sunt coșuri din plasă de sârmă umplute cu piatră. Sunt flexibile, drenante și suportă tasări care ar fisura un zid rigid. Static, sunt tot ziduri de greutate și se verifică la fel.
 
-Pământul armat folosește straturi de geogrile sau benzi care lucrează împreună cu umplutura. Merge foarte bine la ramblee înalte. Armăturile au nevoie de o lungime în spatele feței, de regulă în jur de 0,7 din înălțime, deci și aici spațiul decide.
+Pământul armat folosește straturi de geogrile sau benzi care lucrează împreună cu umplutura. Merge foarte bine la ramblee înalte. Armăturile au nevoie de o lungime importantă în spatele feței, stabilită prin calcul, deci și aici spațiul decide. Pământul armat are și reguli proprii: NP 124 nu i se aplică și trimite la ghidul GP 093-2006 pentru structurile din pământ armat cu materiale geosintetice și metalice.
 
 Când niciuna nu încape sau terenul e slab pe adâncime mare, se trece la pereți pe piloți sau micropiloți, eventual ancorați. Costă mai mult. Uneori e singura variantă care se poate executa fără să închizi drumul.
 
@@ -56,7 +57,7 @@ Un zid de sprijin poate trece toate verificările locale, la răsturnare, la lun
 
 Dacă zidul e amplasat pe o pantă instabilă, suprafața de alunecare poate trece pe sub fundația lui. Zidul nu se rupe. Pleacă întreg, cu tot cu versantul. Verificarea stabilității generale a ansamblului teren plus lucrare e obligatorie și se face pe baza unui studiu geotehnic care să ajungă suficient de adânc.
 
-Normativul NP 124:2010 privind proiectarea geotehnică a lucrărilor de susținere și SR EN 1997-1 (Eurocod 7) tratează aceste verificări. Problema nu e lipsa regulilor. E studiul geotehnic făcut prea superficial ca să găsească suprafața periculoasă.
+Normativul NP 124:2010 privind proiectarea geotehnică a lucrărilor de susținere cere, pentru zidurile de sprijin, verificarea la lunecare pe talpă, la răsturnare, la capacitatea portantă a terenului și la stabilitate generală (VI.2.2–VI.2.6), în corelare cu SR EN 1997-1 (Eurocod 7) și anexa lui națională. Problema nu e lipsa regulilor. E studiul geotehnic făcut prea superficial ca să găsească suprafața periculoasă.
 
 Am scris separat despre [protecția versanților](/blog/protectia-versantilor-consolidari-infrastructura), unde instabilitatea e problema principală și zidul e doar una dintre unelte.
 
@@ -70,4 +71,4 @@ Detalii despre serviciu pe pagina de [lucrări de sprijin și consolidări](/ser
 
 ---
 
-**Surse.** [Ordinul MDRT nr. 2.689/2010](https://lege5.ro/Gratuit/ge2dcnbrge/art-1-ordin-2689-2010?dp=gq4dimzqgu4dg) pentru aprobarea Normativului privind proiectarea geotehnică a lucrărilor de susținere, indicativ NP 124:2010, publicat în M. Of. nr. 158 din 4 martie 2011. SR EN 1997-1, Eurocod 7: Proiectarea geotehnică.
+**Surse.** [Ordinul MDRT nr. 2.689/2010](https://lege5.ro/Gratuit/ge2dcnbrge/art-1-ordin-2689-2010?dp=gq4dimzqgu4dg) pentru aprobarea Normativului privind proiectarea geotehnică a lucrărilor de susținere, indicativ NP 124:2010, publicat în M. Of. nr. 158 din 4 martie 2011. NP 124:2010, pct. I.3 și cap. VI.2. SR EN 1997-1, Eurocod 7: Proiectarea geotehnică, cu anexa națională SR EN 1997-1:2004/NB:2007.
