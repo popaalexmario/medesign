@@ -2,6 +2,7 @@
 title: "STAS 3221 sau Eurocod? Ce încărcări se aplică la poduri"
 description: "Standardele vechi de încărcare sunt anulate, Eurocodurile nu se pot aplica integral la poduri existente. Ce prevede metodologia oficială din 2022."
 pubDate: 2026-10-28
+updatedDate: 2026-12-05
 category: "Tehnic"
 image: "/img/projects/pod%20gogosu.jpg"
 imageAlt: "Pod existent evaluat la încărcările din trafic"
@@ -14,7 +15,7 @@ Dacă ai de reabilitat un pod proiectat în anii '70 sau '80, apare o întrebare
 
 ## Ce a fost și ce este
 
-Lucrările de artă de pe rețeaua de drumuri naționale din România au fost proiectate conform **STAS 3221/1986**, care preciza clasa E și clasa I de încărcare. A fost standardul de referință pentru convoaiele tip, decenii la rând.
+Lucrările de artă de pe rețeaua de drumuri naționale din România au fost proiectate conform **STAS 3221-86**, care stabilea trei clase de încărcare: E, I și II. Clasa E, cea mai severă, însemna convoiul de autocamioane A30 și vehiculul special V80. A fost standardul de referință pentru convoaiele tip, decenii la rând.
 
 Standardul a fost **anulat la 31 iulie 2018**, potrivit catalogului ASRO.
 
@@ -64,11 +65,11 @@ Deci pentru partea seismică rămâi pe alt drum.
 
 Un detaliu cu implicații economice pe care puțini îl discută.
 
-În modelele de încărcare din Eurocod, coeficienții α permit ajustarea acțiunii utile din convoaie. Anexa națională a EN 1991-2 îi fixează în România la **valoarea 1,00, indiferent de condițiile de trafic**.
+În modelele de încărcare din Eurocod, coeficienții α permit ajustarea acțiunii utile din convoaie. Anexa națională SR EN 1991-2/NB îi ia **egali cu 1,0, dacă nu se menționează altfel** (art. 4.3.2(3)). Alte valori se pot adopta doar în situații particulare, la cererea beneficiarului, pe baza unor studii de trafic făcute de o instituție specializată și cu aprobarea autorității relevante.
 
 Metodologia observă că în multe țări europene acest coeficient e corelat cu clasa de importanță a căii rutiere pe care podul o deservește, ceea ce permite reduceri de 10–20% ale aportului acțiunilor din convoaie. Și spune explicit că asemenea studii nu au fost făcute la noi, urmând să fie organizate într-o etapă viitoare.
 
-Practic: un pod de pe un drum comunal cu trafic redus e verificat la aceleași convoaie ca unul de pe o magistrală. În alte țări nu e așa.
+Practic, fără un asemenea studiu, un pod de pe un drum comunal cu trafic redus e verificat la aceleași convoaie ca unul de pe o magistrală. În alte țări nu e așa.
 
 ## Ce înseamnă pentru un beneficiar
 
@@ -84,6 +85,6 @@ Despre când devine obligatorie expertiza și ce trebuie să conțină, am scris
 
 ---
 
-**Surse:** [Reglementarea tehnică din 20.09.2022, Metodologie de evaluare a aptitudinii de exploatare a podurilor rutiere, clasa E de încărcare – conform Eurocoduri](https://lege5.ro/Gratuit/gezdsmrxga2dq/eneralitati-metodologie), publicată în Monitorul Oficial, Partea I, nr. 988 bis. Data anulării STAS 3221-86 este cea din catalogul Asociației de Standardizare din România (ASRO), fișa standardului.
+**Surse:** [Reglementarea tehnică din 20.09.2022, Metodologie de evaluare a aptitudinii de exploatare a podurilor rutiere, clasa E de încărcare – conform Eurocoduri](https://lege5.ro/Gratuit/gezdsmrxga2dq/eneralitati-metodologie), publicată în Monitorul Oficial, Partea I, nr. 988 bis. Data anulării STAS 3221-86 este cea din catalogul Asociației de Standardizare din România (ASRO), fișa standardului. STAS 3221-86, pct. 3.1 și tabelul 3 (clasele de încărcare). SR EN 1991-2:2004/NB:2006, art. 4.3.2(3) (factorii α).
 
 Ai un pod la care expertiza ridică semne de întrebare pe partea de încărcări? [Scrie-ne](/contact).

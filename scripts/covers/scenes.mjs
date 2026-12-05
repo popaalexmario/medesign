@@ -271,4 +271,14 @@ export const scenes = {
       <path d="M925 200l15-25 15 25" ${s(Y, 5)}/>
       <path d="M940 470l-80-80" ${s(Y, 3)}/><path d="M850 380h20v20" ${s(Y, 3)}/>`,
   },
+  'convoaie-stas-3221-eurocod-pod-nou': {
+    alt: 'Ilustrație: pod cu grindă peste o vale, cu un șir de autocamioane și săgeți de încărcare',
+    svg: `
+      <path d="M100 330h1000" ${s(L, 6)}/><path d="M100 360h1000" ${s(M, 3)}/>
+      <path d="M300 360v170M900 360v170M260 530h80M860 530h80" ${s(L, 4)}/>
+      <path d="M100 560c150-40 300-60 500-60s350 20 500 60" ${s(M, 2)} stroke-dasharray="12 10"/>
+      ${[240, 520, 800].map((x) => `<rect x="${x}" y="240" width="160" height="60" rx="6" ${s(L, 3)}/><circle cx="${x + 30}" cy="315" r="14" ${s(L, 3)}/><circle cx="${x + 110}" cy="315" r="14" ${s(L, 3)}/><circle cx="${x + 140}" cy="315" r="14" ${s(L, 3)}/>`).join('')}
+      ${[310, 590, 870].map((x) => `<path d="M${x} 130v80M${x - 14} 194l14 18 14-18" ${s(Y, 5)}/>`).join('')}`,
+  },
 };
+

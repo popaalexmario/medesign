@@ -609,4 +609,27 @@ export const DIAGRAMS = [
     ],
     footer: 'Raze minime: 12,0 m (camioane, autobuze), 20,0 m (articulate). Dublu sens: alee dublă.',
   },
+  {
+    file: 'convoaie-stas-eurocod', kind: 'columns',
+    title: 'Convoaie: STAS 3221-86 și anexa națională SR EN 1991-2',
+    subtitle: 'STAS 3221-86 (anulat); SR EN 1991-2:2004/NB:2006',
+    cols: [
+      { head: 'STAS 3221-86', color: '#1e3a5f', rows: [
+        'Clasa E: A30 și V80',
+        'Clasa I: A13 și S60; clasa II: A10 și S40',
+        'A30: autocamioane de 300 kN; V80: 800 kN pe 4 osii',
+        'Reducere 15% / 25% la 3 / 4+ șiruri',
+        'Pământ echivalent: 1,30 / 1,00 / 0,70 m',
+      ] },
+      { head: 'Anexa națională (NB)', color: '#d97706', rows: [
+        'Factori α = 1,0, dacă nu se precizează altfel',
+        'LM2 pentru elemente de 3–7 m',
+        'Frânare între 300 și 900 kN',
+        'Terasament: LM1, tandem echivalent pe 2,20 x 3,0 m',
+        'Pasarele: 5 kN/m² și 10 kN',
+      ] },
+    ],
+    footer: 'Podurile existente se evaluează după Metodologia din 2022 (convoaie clasa E + Eurocoduri).',
+  },
 ];
+
