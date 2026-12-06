@@ -163,6 +163,10 @@ eroare se vede.
   răsturnare, capacitate portantă, stabilitate generală (VI.2.2–VI.2.6).
 - Pasarele: SR EN 1990/A1:2006, A2.4.3.2 (0,7 / 0,2 / 0,4 m/s²; 5 Hz / 2,5 Hz). Anexa națională
   SR EN 1990/NA:2006 e doar pentru clădiri; pentru poduri există SR EN 1990/A1/NA:2009 (nu o avem).
+- PD 177-2001 (Ordinul dir. gen. AND nr. 9/17.01.2001; citit pag. 1–6, cap. 1–4): osie standard
+  115 kN (57,5 kN roți duble, 0,625 MPa), pământ P1–P5, regim hidrologic 1/2a/2b, Ep tabel 2,
+  îngheț-dezgheț STAS 1709/2. Domeniu: drumuri și străzi clase I–III (platformele nu sunt listate).
+  Rigid: NP 081. NP 116-2004 = doar străzi (art. 2).
 - STAS 3221-86 anulat 31.07.2018. Pentru poduri existente se aplică
   Metodologia din 20.09.2022 (M. Of. nr. 988 bis): convoaie vechi clasa E +
   verificare după Eurocoduri.
@@ -286,7 +290,7 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 19.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 20.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
@@ -296,7 +300,7 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
   15.12 dimensiuni parcare autoturisme, 16.12 parcare camioane (ambele NP 24-2022),
   17.12 convoaie STAS 3221 vs anexa națională SR EN 1991-2 (pod nou), 18.12 rampe pietonale,
   19.12 locuri de parcare pentru persoane cu handicap (ambele NP 051-2012).
-  Amânat: structura rutieră pentru platforme cu camioane (NP 116-2004 primit, scanat, 210 pag.). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
+  20.12 structura rutieră pentru platforme cu camioane (PD 177-2001). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
   (Remote Control listează doar „2025” și „07 CLAUDE”, ambele indisponibile).
 
 ## Surse online

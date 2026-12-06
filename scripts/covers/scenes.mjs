@@ -301,5 +301,16 @@ export const scenes = {
       <path d="M500 590h120M500 580v20M620 580v20" ${s(Y, 4)}/>
       <path d="M200 510h800" ${s(M, 2)}/>`,
   },
+  'structura-rutiera-platforma-camioane-pd-177': {
+    alt: 'Ilustrație: secțiune prin structura rutieră a unei platforme, cu straturile și o roată dublă deasupra',
+    svg: `
+      <path d="M120 300h960" ${s(Y, 6)}/>
+      <path d="M120 340h960M120 400h960M120 470h960" ${s(L, 3)}/>
+      <path d="M120 300v170M1080 300v170" ${s(M, 2)}/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => `<circle cx="${170 + i * 75}" cy="${370 + (i % 2) * 10}" r="6" ${s(M, 2)}/>`).join('')}
+      <path d="M120 520c200 15 400-10 600 5s300 10 360 0" ${s(M, 2)} stroke-dasharray="12 10"/>
+      <circle cx="560" cy="245" r="50" ${s(L, 4)}/><circle cx="640" cy="245" r="50" ${s(L, 4)}/>
+      <path d="M600 120v70M584 174l16 18 16-18" ${s(Y, 5)}/>`,
+  },
 };
 

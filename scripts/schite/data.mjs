@@ -666,5 +666,18 @@ export const DIAGRAMS = [
     ],
     footer: 'La parcare perpendiculară cu spatele spre o zonă pietonală la nivel: lungime 5,00 m.',
   },
+  {
+    file: 'pd177-date-intrare', kind: 'steps', cols: 1,
+    title: 'Dimensionarea structurii rutiere: datele de intrare',
+    subtitle: 'PD 177-2001, cap. 1–4',
+    steps: [
+      { t: 'Traficul de calcul', s: 'osii standard de 115 kN, în m.o.s. (pct. 3)', hi: true },
+      { t: 'Tipul de pământ P1–P5', s: 'din studiul geotehnic (tabelul 1)' },
+      { t: 'Tipul climatic și regimul hidrologic 1 / 2a / 2b', s: 'harta din normativ și scurgerea apei (pct. 4.2.3)' },
+      { t: 'Modulul de elasticitate dinamic al terenului', s: 'tabelul 2' },
+      { t: 'Alcătuirea și analiza structurii', s: 'apoi verificarea la îngheț-dezgheț, STAS 1709/2' },
+    ],
+    footer: 'Pe o platformă privată, traficul vine din datele beneficiarului, nu din recensământ.',
+  },
 ];
 
