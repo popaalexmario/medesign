@@ -1,6 +1,6 @@
 ---
 title: "Structura rutieră pentru o platformă cu camioane: de unde pornește"
-description: "Ce date intră în dimensionarea unei platforme pentru trafic greu după PD 177-2001: osia standard de 115 kN, traficul de calcul, pământul, clima și regimul hidrologic."
+description: "Ce date intră în dimensionarea unei platforme cu trafic greu după PD 177-2001: osia standard de 115 kN, traficul de calcul, pământul, clima și regimul hidrologic."
 pubDate: 2026-12-20
 category: "Tehnic"
 image: "/img/blog/cover-structura-rutiera-platforma-camioane-pd-177.webp"
