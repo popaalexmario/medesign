@@ -42,8 +42,8 @@ La un proiect sau articol nou, creează și folderul lui în `poze/` cu un `.git
 
 **Publicare programată.** Un articol cu `pubDate` în viitor nu apare nicăieri
 (pagină, listă, RSS, sitemap), prin `src/utils/published.ts`. Workflow-ul
-`.github/workflows/publicare-programata.yml` rulează zilnic la 05:07 UTC și, dacă
-are ceva programat azi, face un commit gol în ambele branch-uri ca să pornească
+`.github/workflows/publicare-programata.yml` încearcă de cinci ori pe zi (GitHub întârzie
+programările cu ore), recuperează ultimele 3 zile și, dacă are ceva nepublicat, face un commit gol în ambele branch-uri ca să pornească
 build-ul. Articolele între ele se programează în ordinea linkurilor interne:
 cel care e citat apare primul. Dacă se citează reciproc, nu e nicio problemă:
 `integrations/trailing-slash.mjs` lasă ca text simplu linkul spre un articol nepublicat
@@ -254,6 +254,13 @@ eroare se vede.
 - Pagina /proba e doar pentru previzualizări (noindex, fără sitemap).
 
 ## SEO tehnic
+
+- Audit dec. 2026: Lighthouse mobil 95 performanță, 100 accesibilitate; SEO 92 doar pentru că
+  verificatorul nu cunoaște `Content-Signal` din robots.txt (decizie: rămâne).
+- `integrations/rehype-imagini.mjs`: dimensiuni și încărcare leneșă la imaginile din articole; schițele
+  se derulează lateral pe telefon. Articolele recomandate se aleg după cuvinte comune, nu după dată.
+- `public/_headers`: HSTS (fără subdomenii), cache lung pentru `_astro`, 7 zile pentru `/img`. O imagine
+  înlocuită sub același nume se vede la vizitatorii vechi după cel mult 7 zile; mai bine nume nou.
 
 - Linkurile interne primesc „/” final la build (`integrations/trailing-slash.mjs`),
   ca să nu treacă prin redirecționarea 308 a Cloudflare. URL-urile din schema

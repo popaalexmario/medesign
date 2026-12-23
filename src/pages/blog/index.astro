@@ -110,11 +110,11 @@ const jsonLd = {
                     <span class="bg-accent-500/10 text-accent-600 px-3 py-1 rounded-full font-semibold">
                       {post.data.category}
                     </span>
-                    <time datetime={post.data.pubDate.toISOString()} class="text-steel-400">
+                    <time datetime={post.data.pubDate.toISOString()} class="text-steel-500">
                       {fmtDate(post.data.pubDate)}
                     </time>
                     <span class="text-steel-300">·</span>
-                    <span class="text-steel-400">{readingTime(post.body)} min</span>
+                    <span class="text-steel-500">{readingTime(post.body)} min</span>
                   </div>
 
                   <h2 class="font-heading font-bold text-[18px] text-brand-800 mt-3 leading-snug">
@@ -141,7 +141,7 @@ const jsonLd = {
             ))}
           </div>
 
-          <p class="text-steel-400 text-center text-[14px] mt-8 hidden" id="no-results">
+          <p class="text-steel-500 text-center text-[14px] mt-8 hidden" id="no-results">
             Nu există articole în această categorie.
           </p>
         </>

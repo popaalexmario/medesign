@@ -144,34 +144,34 @@ const jsonLd = [
             <h2 class="font-heading font-bold text-brand-800 text-[16px] mb-4">Date proiect</h2>
             <dl class="space-y-3 text-[14px]">
               <div>
-                <dt class="text-steel-400 text-[12px] uppercase tracking-wide">Localizare</dt>
+                <dt class="text-steel-500 text-[12px] uppercase tracking-wide">Localizare</dt>
                 <dd class="text-steel-700 font-medium mt-0.5">{d.location}</dd>
               </div>
               <div>
-                <dt class="text-steel-400 text-[12px] uppercase tracking-wide">Județ</dt>
+                <dt class="text-steel-500 text-[12px] uppercase tracking-wide">Județ</dt>
                 <dd class="text-steel-700 font-medium mt-0.5">{d.judet}</dd>
               </div>
               {d.beneficiar && (
                 <div>
-                  <dt class="text-steel-400 text-[12px] uppercase tracking-wide">
+                  <dt class="text-steel-500 text-[12px] uppercase tracking-wide">
                     {d.beneficiarPrin ? 'Beneficiar final' : 'Beneficiar'}
                   </dt>
                   <dd class="text-steel-700 font-medium mt-0.5">{d.beneficiar}</dd>
                   {d.beneficiarPrin && (
-                    <dd class="text-steel-400 text-[12px] mt-0.5">{d.beneficiarPrin}</dd>
+                    <dd class="text-steel-500 text-[12px] mt-0.5">{d.beneficiarPrin}</dd>
                   )}
                 </div>
               )}
               <div>
-                <dt class="text-steel-400 text-[12px] uppercase tracking-wide">Faza de proiectare</dt>
+                <dt class="text-steel-500 text-[12px] uppercase tracking-wide">Faza de proiectare</dt>
                 <dd class="text-steel-700 font-medium mt-0.5">{d.faza}</dd>
               </div>
               <div>
-                <dt class="text-steel-400 text-[12px] uppercase tracking-wide">Perioadă</dt>
+                <dt class="text-steel-500 text-[12px] uppercase tracking-wide">Perioadă</dt>
                 <dd class="text-steel-700 font-medium mt-0.5">{d.year}</dd>
               </div>
               <div>
-                <dt class="text-steel-400 text-[12px] uppercase tracking-wide">Tip lucrări</dt>
+                <dt class="text-steel-500 text-[12px] uppercase tracking-wide">Tip lucrări</dt>
                 <dd class="text-steel-700 font-medium mt-0.5">{d.categories.join(', ')}</dd>
               </div>
             </dl>
@@ -187,7 +187,7 @@ const jsonLd = [
 
           {region && (
             <a href={`/zone/${region.id}`} class="block bg-white border border-steel-100 rounded-2xl p-5 hover:shadow-lg hover:border-accent-500/40 transition-all group">
-              <p class="text-steel-400 text-[12px] uppercase tracking-wide">Acoperire</p>
+              <p class="text-steel-500 text-[12px] uppercase tracking-wide">Acoperire</p>
               <p class="font-heading font-bold text-brand-800 text-[15px] mt-1 group-hover:text-accent-600 transition-colors">
                 Proiecte în {region.shortName} →
               </p>
@@ -218,7 +218,7 @@ const jsonLd = [
                   <span class="px-2.5 py-0.5 rounded-full bg-accent-500/15 text-accent-700 text-[12px] font-semibold">Faza: {p.data.faza}</span>
                 </div>
                 <h3 class="font-heading font-bold text-[15px] text-brand-800 mt-1.5 leading-snug group-hover:text-accent-600 transition-colors">{p.data.title}</h3>
-                <p class="text-steel-400 text-[13px] mt-1.5">{p.data.location}</p>
+                <p class="text-steel-500 text-[13px] mt-1.5">{p.data.location}</p>
               </div>
             </a>
           ))}

@@ -24,11 +24,26 @@ const allPosts = (await getCollection('blog', isPublished)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-const sameCategory = allPosts.filter(
-  (p) => p.slug !== post.slug && p.data.category === post.data.category
-);
-const others = allPosts.filter((p) => p.slug !== post.slug && p.data.category !== post.data.category);
-const related = [...sameCategory, ...others].slice(0, 3);
+// Articolele recomandate: cele care împart cele mai multe cuvinte din titlu și
+// cuvinte-cheie. Cuvintele rare cântăresc mai mult decât cele care apar peste tot.
+const words = (p: CollectionEntry<'blog'>) =>
+  new Set(
+    `${p.data.title} ${p.data.keywords.join(' ')}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .split(/[^a-z0-9]+/).filter((w) => w.length > 3)
+  );
+const wordsOf = new Map(allPosts.map((p) => [p.slug, words(p)]));
+const freq = new Map<string, number>();
+for (const set of wordsOf.values()) for (const w of set) freq.set(w, (freq.get(w) ?? 0) + 1);
+const mine = words(post);
+const score = (p: CollectionEntry<'blog'>) =>
+  [...wordsOf.get(p.slug)!].reduce((t, w) => t + (mine.has(w) ? 1 / freq.get(w)! : 0), 0) +
+  (p.data.category === post.data.category ? 0.05 : 0);
+const related = allPosts
+  .filter((p) => p.slug !== post.slug)
+  .map((p) => ({ p, s: score(p) }))
+  .sort((a, b) => b.s - a.s)
+  .slice(0, 3)
+  .map(({ p }) => p);
 
 const readingTime = Math.max(1, Math.ceil(post.body.split(/\s+/).length / 200));
 const toc = headings.filter((h) => h.depth === 2);

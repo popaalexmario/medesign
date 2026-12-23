@@ -1,17 +1,27 @@
 # Articolele cu pubDate în viitor nu apar pe site (vezi src/utils/published.ts).
-# În fiecare dimineață, la 07:07 ora României (05:07 UTC iarna), workflow-ul
-# caută articolele programate pentru ziua curentă. Dacă găsește, face un commit
+# GitHub pornește programările cu întârzieri de ore (dec. 2026: între 10:30 și
+# 01:00 a doua zi, deși ora cerută era 05:07 UTC), de aceea sunt mai multe
+# încercări pe zi. Prima care rulează publică, restul nu mai fac nimic. Se
+# recuperează și articolele din ultimele 3 zile, dacă o zi a fost sărită.
+# Când găsește ceva nepublicat, workflow-ul face un commit
 # gol în main și în branch-ul de producție, iar Cloudflare Pages reconstruiește
 # site-ul cu articolul nou. În zilele fără nimic programat nu face nimic.
 name: Publicare programată
 
 on:
   schedule:
+    - cron: '11 0 * * *'
+    - cron: '23 2 * * *'
     - cron: '7 5 * * *'
+    - cron: '41 7 * * *'
+    - cron: '19 11 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: publicare-programata
 
 jobs:
   publica:
@@ -22,12 +32,20 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Caută articolele programate pentru azi
+      - name: Caută articolele ajunse la dată și nepublicate
         id: azi
         run: |
-          AZI=$(date -u +%F)
-          LISTA=$(grep -l "^pubDate: ${AZI}\s*$" src/content/blog/*.md | xargs -r -n1 basename | sed 's/\.md$//' | paste -sd ' ' -)
-          echo "Azi: ${AZI}. Programate: ${LISTA:-niciunul}"
+          LISTA=""
+          for i in 3 2 1 0; do
+            ZI=$(date -u -d "-$i day" +%F)
+            for f in $(grep -l "^pubDate: ${ZI}\s*$" src/content/blog/*.md); do
+              SLUG=$(basename "$f" .md)
+              # fără pipe spre grep -q: cu pipefail, git log ar putea primi SIGPIPE
+              FACUT=$(git log --since='10 days ago' --fixed-strings --grep="Publicare programată: " --format=%s | tr ' ' '\n' | grep -cx -- "$SLUG" || true)
+              [ "$FACUT" -gt 0 ] || LISTA="${LISTA:+$LISTA }$SLUG"
+            done
+          done
+          echo "De publicat: ${LISTA:-nimic}"
           echo "lista=${LISTA}" >> "$GITHUB_OUTPUT"
 
       - name: Declanșează publicarea

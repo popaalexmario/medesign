@@ -3,6 +3,7 @@ import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
 import trailingSlash from './integrations/trailing-slash.mjs';
+import rehypeImagini from './integrations/rehype-imagini.mjs';
 
 // Data ultimei modificări pentru articole (updatedDate sau pubDate), pusă în
 // sitemap ca <lastmod>, ca Google și Bing să știe ce s-a schimbat.
@@ -29,6 +30,7 @@ export default defineConfig({
     }),
     trailingSlash(),
   ],
+  markdown: { rehypePlugins: [rehypeImagini] },
   site: 'https://me-design.ro',
   // Paginile se încarcă în fundal când mouse-ul trece peste link (pe telefon,
   // când linkul apare pe ecran), deci click-ul deschide pagina aproape instant.

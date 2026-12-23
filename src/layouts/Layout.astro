@@ -309,6 +309,14 @@ const siteGraph = {
       }
 
       /* Antetul paginilor interioare (fundal 3): grafit cu lumină galbenă difuză. */
+      /* Schițele cu text din articole: pe telefon se derulează lateral, la mărime lizibilă. */
+      .schita { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 1rem; }
+      .schita img { margin: 0 !important; }
+      .schita { margin: 2em 0; }
+      @media (max-width: 640px) {
+        .schita img { width: 680px; max-width: none; }
+        .schita { box-shadow: inset -14px 0 12px -12px rgba(18, 20, 23, 0.25); }
+      }
       .page-hero,
       .dark-glow {
         background:

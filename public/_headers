@@ -5,3 +5,17 @@
   Link: </llms.txt>; rel="describedby"; type="text/plain"
 /en/
   Link: </llms.txt>; rel="describedby"; type="text/plain"
+
+# Securitate, pe tot site-ul. HSTS fără includeSubDomains: mail.me-design.ro e la alt furnizor.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Fișierele din _astro au amprenta în nume, deci nu se schimbă niciodată sub același nume.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+/img/*
+  Cache-Control: public, max-age=604800
+/vendor/*
+  Cache-Control: public, max-age=2592000
