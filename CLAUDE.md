@@ -45,7 +45,13 @@ La un proiect sau articol nou, creează și folderul lui în `poze/` cu un `.git
 `.github/workflows/publicare-programata.yml` rulează zilnic la 05:07 UTC și, dacă
 are ceva programat azi, face un commit gol în ambele branch-uri ca să pornească
 build-ul. Articolele între ele se programează în ordinea linkurilor interne:
-cel care e citat apare primul.
+cel care e citat apare primul. Dacă se citează reciproc, nu e nicio problemă:
+`integrations/trailing-slash.mjs` lasă ca text simplu linkul spre un articol nepublicat
+și îl face link la build-ul din ziua publicării lui.
+
+**Randări 3D (cerința lui Mario, dec. 2026: poze, schițe sau randări la fiecare articol).**
+Scene three.js în `scripts/randari/scenes.mjs`, generate cu `scripts/randari/generate.mjs`
+(comanda e în fișier) în `public/img/blog/randari/`. Poartă eticheta „randare ilustrativă”.
 
 **Schițe.** Desenele SVG din articole sunt în `public/img/blog/schite/`, în
 culorile site-ului, cu legendă numerotată și mențiunea „schiță de principiu”.
@@ -167,6 +173,17 @@ eroare se vede.
   115 kN (57,5 kN roți duble, 0,625 MPa), pământ P1–P5, regim hidrologic 1/2a/2b, Ep tabel 2,
   îngheț-dezgheț STAS 1709/2. Domeniu: drumuri și străzi clase I–III (platformele nu sunt listate).
   Rigid: NP 081. NP 116-2004 = doar străzi (art. 2).
+- Semnalistică și calmarea traficului: CATUC art. 299 alin. (2) lit. b) pct. 7 (fără AC și fără
+  notificare: treceri supraînălțate, semnalistică, marcaje, cu avizul Comisiei de circulație, acordul
+  brigăzii rutiere și al administratorului, înainte); art. 300 lit. d) (aviz de amplasare); OUG 195/2002
+  art. 30 alin. (4), art. 33 alin. (1) (avizul poliției rutiere).
+- AND 600-2010 (Decizia CNADNR 898/11.11.2010): minigirație raza interioară 3–6 m, trafic greu max 10%
+  (tab. 22); giratoriu 6–20 m, Re 11,50, cale inelară 5,50 (tab. 23); insule 2,00 m (tab. 24). Există și o
+  „Revizuire 2” în folderul lui Mario, necitită.
+- Ziduri: CATUC art. 289 alin. (2) lit. b) expertiză geotehnică la ziduri peste 3 m, săpături peste 6 m
+  sau pante cu potențial de alunecare; art. 299 alin. (2) lit. b) pct. 4 ziduri în interiorul proprietății.
+  NP 124: greutate din beton până la 6 m; cornier H/24 (min 25 cm), talpă H/3–H/2 (fig. VI.1); piloți cu
+  interdistanțe în consolă sub 5 m, rezemat 4–20 m (tab. VII-2, VII-3), nu sub apa subterană.
 - STAS 3221-86 anulat 31.07.2018. Pentru poduri existente se aplică
   Metodologia din 20.09.2022 (M. Of. nr. 988 bis): convoaie vechi clasa E +
   verificare după Eurocoduri.
@@ -290,7 +307,7 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 20.12.2026. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 08.01.2027. Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
@@ -300,7 +317,10 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
   15.12 dimensiuni parcare autoturisme, 16.12 parcare camioane (ambele NP 24-2022),
   17.12 convoaie STAS 3221 vs anexa națională SR EN 1991-2 (pod nou), 18.12 rampe pietonale,
   19.12 locuri de parcare pentru persoane cu handicap (ambele NP 051-2012).
-  20.12 structura rutieră pentru platforme cu camioane (PD 177-2001). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
+  20.12 structura rutieră pentru platforme cu camioane (PD 177-2001).
+  27–30.12: elemente prefabricate pe străzi existente (introducere, sens giratoriu din module,
+  separatoare și refugii, stâlpișori flexibili). 04–08.01.2027: ziduri de sprijin (beton, gabioane,
+  blocheți, coloane cu grindă de coronament, studiu de caz pe o situație tip, nu pe un proiect al firmei). Folderul „05 MAPA INGINERULUI” nu e oferit sesiunilor cloud
   (Remote Control listează doar „2025” și „07 CLAUDE”, ambele indisponibile).
 
 ## Surse online
