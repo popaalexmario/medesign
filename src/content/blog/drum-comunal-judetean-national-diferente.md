@@ -13,12 +13,12 @@ Un drum comunal leagă satele între ele și de reședința comunei. Un drum jud
 
 De categorie depind proprietarul, administratorul, lățimea și distanța la care ai voie să pui gardul.
 
-| | Drum național | Drum județean | Drum comunal |
+| | Drum comunal | Drum județean | Drum național |
 |---|---|---|---|
-| Proprietar | statul | județul | comuna, orașul sau municipiul |
-| Administrator | Ministerul Transporturilor, direct sau prin compania de drumuri | consiliul județean | consiliul local |
-| Excepție | în intravilanul municipiilor, consiliul local | în intravilanul orașelor și municipiilor, consiliul local | fără |
-| Distanța din ax până la gard, în localități rurale | minimum 13 m | minimum 12 m | minimum 10 m |
+| Proprietar | comuna, orașul sau municipiul | județul | statul |
+| Administrator | consiliul local | consiliul județean | Ministerul Transporturilor, direct sau prin compania de drumuri |
+| Excepție | fără | în intravilanul orașelor și municipiilor, consiliul local | în intravilanul municipiilor, consiliul local |
+| Distanța din ax până la gard, în localități rurale | minimum 10 m | minimum 12 m | minimum 13 m |
 
 Regulile sunt în Ordonanța Guvernului nr. 43/1997 privind regimul drumurilor. Lățimile sunt în normele tehnice aprobate prin Ordinul ministrului transporturilor nr. 1296/2017.
 
