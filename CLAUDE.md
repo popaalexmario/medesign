@@ -134,6 +134,9 @@ eroare se vede.
 - **PAC** înlocuiește DTAC, **PAD** înlocuiește DTAD.
 - Clase de consecințe **CC1–CC4** (art. 370) în locul categoriilor A–D.
   Până la metodologie, încadrarea se face **exclusiv după anexa 6**.
+- Anexa 6 CATUC (citită integral dec. 2026), rutier: CC1 poduri mici și podețe; CC2 drumuri, poduri sub 100 m,
+  tunele sub 500 m; CC3 autostrăzi, drumuri expres/europene, poduri peste 100 m, infrastructura feroviară (LFI = CC2).
+  Art. 370 alin. (14): proiectantul stabilește clasa, una inferioară e interzisă.
 - Asistența tehnică: art. 521 (obligatorie + opțională, rămâne la proiectant);
   activitățile obligatorii sunt art. 426 alin. (1) lit. e), h), i), j), k).
   Art. 426 alin. (4): proiectantul nu răspunde de controlul calității execuției.
@@ -275,6 +278,9 @@ eroare se vede.
 - Sitemap cu `<lastmod>` pentru articole (din `astro.config.mjs`).
 - IndexNow: `.github/workflows/indexnow.yml` anunță Bing la fiecare push în
   branch-ul de producție; cheia e fișierul din `public/<cheie>.txt`.
+
+- Search Console (export 24.12.2026): 111 clicuri / 28 zile (+63%), poziție medie circa 7. Căutări cu afișări și puține
+  clicuri: SF/DALI, clasa de consecințe, podețe, drum comunal, gabioane, as-built, lățime drum servitute.
 
 ## Bara cu logouri
 
