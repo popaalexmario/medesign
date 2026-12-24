@@ -3,8 +3,8 @@ title: "Expertiză tehnică sau verificare de proiect? Nu sunt același lucru"
 description: "Expertul evaluează construcția, verificatorul controlează proiectul. Ce face fiecare, când e obligatoriu și ce schimbă cele patru niveluri de verificare din CATUC."
 pubDate: 2026-11-12
 category: "Ghiduri"
-image: "/img/blog/cover-expertiza-tehnica-vs-verificare-proiect.webp"
-imageAlt: "Ilustrație: pod existent examinat, alături de o planșă verificată"
+image: "/img/projects/pod%20gogosu.jpg"
+imageAlt: "Pod suspendat existent peste un braț de fluviu"
 keywords: ["expertiza tehnica", "verificare proiect", "verificator atestat", "expert tehnic atestat", "niveluri de verificare CATUC", "NVP"]
 ---
 

@@ -4,8 +4,8 @@ description: "Expertiza tehnică la poduri: când o cere legea, ce conține, cin
 pubDate: 2026-10-20
 updatedDate: 2026-11-12
 category: "Tehnic"
-image: "/img/blog/cover-expertiza-tehnica-pod-cand-este-obligatorie.webp"
-imageAlt: "Ilustrație: pod cu fisuri marcate și puncte de investigare"
+image: "/img/projects/POD%20LUGOJ.jpg"
+imageAlt: "Pod metalic vechi, structură supusă expertizei tehnice"
 keywords: ["expertiza tehnica pod", "reabilitare pod", "consolidare pod", "stare tehnica pod", "expert tehnic atestat"]
 ---
 
@@ -82,6 +82,10 @@ Se întâmplă des la poduri vechi, mai ales cele dinainte de 1990 sau preluate 
 Nu e un impediment. Expertiza se face pe relevare efectivă și investigații în teren. Costul și durata cresc, fiindcă volumul de investigații e mai mare, dar evaluarea rămâne posibilă.
 
 La podurile clasate ca monument istoric apar în plus cerințe de avizare și restricții privind soluțiile admisibile. Iar expertiza o poate face numai un expert atestat suplimentar în protejarea monumentelor istorice (art. 436 alin. (2) din CATUC). De luat în calcul de la început, nu când ai terminat proiectul. Detalii în articolul despre [podurile monument istoric](/blog/poduri-monument-istoric-interventii).
+
+![Pod metalic vechi cu grindă cu zăbrele, vedere laterală](/img/blog/foto/lugoj-pod-fier-lateral.webp)
+
+*Pod metalic de la începutul secolului XX.*
 
 ## Experiența noastră
 

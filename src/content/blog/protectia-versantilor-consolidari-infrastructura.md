@@ -3,14 +3,8 @@ title: "Protecția versanților: cum se apără drumurile de alunecări"
 description: "Căderi de piatră, alunecări și eroziune afectează tot mai multe drumuri. Soluțiile de consolidare și noile cerințe de reziliență din CATUC."
 pubDate: 2026-10-08
 category: "Tehnic"
-image: "/img/blog/foto/plasa-retinere-versant.webp"
-imageAlt: "Barieră de reținere a căderilor de piatră în lungul unui drum de pădure"
-imageCredit:
-  caption: "Barieră de reținere a căderilor de piatră, Götzis, Austria."
-  author: "Asurnipal"
-  source: "https://commons.wikimedia.org/wiki/File:Goetzis-Balittaweg-rockfall_catchment_fence-01ASD.jpg"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+image: "/img/projects/dn7.webp"
+imageAlt: "Lucrări de protecție a versanților pe un drum național"
 keywords: ["protectie versanti", "consolidare taluz", "zid de sprijin", "alunecare de teren", "caderi de piatra", "reziliența constructiilor"]
 ---
 
@@ -35,6 +29,10 @@ O alunecare progresivă dă semne. Desprinderea de material din versant nu dă n
 Pe sectoarele care traversează defilee sau zone cu versanți stâncoși, materialul ajunge direct pe carosabil. Nu vorbim doar de pagube materiale. Vorbim de accidente cu vătămări corporale grave.
 
 Pentru administratorul drumului mai există o dimensiune, una de răspundere. Un sector cu istoric cunoscut de căderi, pentru care nu s-a luat nicio măsură, e greu de explicat după ce s-a întâmplat ceva.
+
+![Barieră de reținere a căderilor de piatră în lungul unui drum de pădure](/img/blog/foto/plasa-retinere-versant.webp)
+
+*Barieră de reținere a căderilor de piatră, Götzis, Austria. Foto: [Asurnipal](https://commons.wikimedia.org/wiki/File:Goetzis-Balittaweg-rockfall_catchment_fence-01ASD.jpg), licență [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Wikimedia Commons.*
 
 ## Ce aduce CATUC
 
@@ -73,6 +71,10 @@ O consolidare proiectată fără investigații e o presupunere scumpă.
 Îți trebuie studiu geotehnic detaliat, cu foraje și sondaje amplasate astfel încât să intercepteze suprafața de alunecare potențială. Studiu topografic care să acopere și zona din afara amprizei drumului. Monitorizarea deplasărilor, acolo unde fenomenul e activ, fiindcă altfel nu știi cu ce viteză evoluează. Studiu hidrologic și hidrogeologic, pentru regimul apelor de suprafață și subterane. Și expertiză tehnică, pentru intervențiile la lucrări de sprijin existente.
 
 Pentru intervențiile la construcții existente, CATUC prevede elaborarea studiilor diagnostic și a celor de specialitate, expertiza tehnică și, după caz, altele în funcție de obiectiv.
+
+![Utilaj care lucrează la protecția unui versant stâncos lângă carosabil](/img/blog/foto/dn7-versanti-lucrari.webp)
+
+*Lucrări de protecție a versantului, lângă un drum aflat în circulație.*
 
 ## Versantul și drumul sunt un singur proiect
 

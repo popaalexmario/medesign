@@ -3,8 +3,8 @@ title: "Poduri monument istoric: expertiză, proiect și avize"
 description: "Ce se schimbă când podul e în Lista Monumentelor Istorice: atestări suplimentare, avizul Ministerului Culturii, termene și soluții admisibile."
 pubDate: 2026-11-12
 category: "Legislație"
-image: "/img/blog/cover-poduri-monument-istoric-interventii.webp"
-imageAlt: "Ilustrație: pod metalic vechi, cu grindă cu zăbrele parabolică și nituri"
+image: "/img/projects/POD%20LUGOJ.jpg"
+imageAlt: "Pod metalic istoric, cu grindă cu zăbrele"
 keywords: ["pod monument istoric", "aviz ministerul culturii pod", "reabilitare pod istoric", "lista monumentelor istorice", "expert atestat monumente istorice"]
 ---
 
@@ -51,6 +51,10 @@ Elementele originale se păstrează acolo unde starea lor o permite. Înlocuiril
 Aspectul exterior face parte din valoarea monumentului: parapeți, console, profilele vizibile. Orice element adăugat pentru siguranța circulației trebuie gândit și din acest unghi.
 
 Iar capacitatea portantă are o limită pe care nu o forțezi. Uneori răspunsul corect e un pod istoric care rămâne pietonal sau cu restricție de tonaj, cu traficul greu mutat pe o structură nouă alături. E o decizie de administrator, dar proiectantul trebuie să o pună pe masă.
+
+![Calea unui pod metalic istoric, între grinzile cu zăbrele](/img/blog/foto/lugoj-pod-fier-cale.webp)
+
+*Pod metalic cu grindă cu zăbrele, clasat monument istoric.*
 
 ## Ce diferă tehnic
 

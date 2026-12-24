@@ -3,8 +3,8 @@ title: "Proiectarea unei parcări: ce decide și ce se schimbă din 2027"
 description: "Ce contează la o parcare sau o platformă: vehicule, teren, apă, acces. Plus obligațiile din art. 406 CATUC pentru parcările de peste 500 mp."
 pubDate: 2026-11-22
 category: "Ghiduri"
-image: "/img/blog/cover-proiectare-parcare-platforma-ce-decide.webp"
-imageAlt: "Ilustrație: plan de parcare cu locuri, alee și direcția de scurgere a apei"
+image: "/img/projects/fetesti-calarasi.webp"
+imageAlt: "Parcare amenajată cu dale înierbate lângă un trotuar"
 keywords: ["proiectare parcare", "proiect parcare", "platformă carosabilă", "parcare art. 406 CATUC", "drenaj sustenabil parcare", "parcare 500 mp"]
 ---
 

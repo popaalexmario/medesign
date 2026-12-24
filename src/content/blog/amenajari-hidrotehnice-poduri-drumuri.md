@@ -3,8 +3,8 @@ title: "Apa și infrastructura: afuieri, apărări de mal, avize"
 description: "De ce podurile peste râuri cad de jos în sus, ce lucrări hidrotehnice însoțesc un drum sau un pod și ce cere Legea apelor înainte de execuție."
 pubDate: 2026-11-12
 category: "Tehnic"
-image: "/img/blog/cover-amenajari-hidrotehnice-poduri-drumuri.webp"
-imageAlt: "Ilustrație: secțiune printr-un râu cu maluri apărate și un pod deasupra nivelului de calcul"
+image: "/img/blog/cover-craiova-casetare.webp"
+imageAlt: "Vedere aeriană a unui canal casetat în execuție"
 keywords: ["afuiere pod", "aparare de mal", "aviz gospodarirea apelor", "amenajari hidrotehnice", "regularizare albie", "traversare curs de apa"]
 ---
 

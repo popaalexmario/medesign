@@ -3,8 +3,8 @@ title: "De ce reabilitarea podurilor nu mai poate fi amânată"
 description: "Podurile proiectate după normele vechi se confruntă cu încărcări mai severe. Ce înseamnă trecerea la Eurocoduri și cum se prelungește durata de viață."
 pubDate: 2026-10-22
 category: "Tehnic"
-image: "/img/blog/cover-reabilitarea-podurilor-de-ce-conteaza-acum.webp"
-imageAlt: "Ilustrație: pod pe grinzi înainte și după reabilitare"
+image: "/img/projects/pod%20gladiolelor.png"
+imageAlt: "Reparație capitală la un pod existent"
 keywords: ["reabilitare pod", "Eurocod poduri", "SR EN 1991-2", "STAS 3221", "capacitate portanta pod", "durata de existenta"]
 ---
 

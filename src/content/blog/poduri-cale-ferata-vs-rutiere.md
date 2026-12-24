@@ -3,8 +3,8 @@ title: "Poduri de cale ferată: ce diferă față de cele rutiere"
 description: "Încărcări, gabarit de liberă trecere, electrificare și execuție fără oprirea circulației. De ce un pod CF nu se proiectează ca unul de șosea."
 pubDate: 2026-10-25
 category: "Tehnic"
-image: "/img/blog/cover-poduri-cale-ferata-vs-rutiere.webp"
-imageAlt: "Ilustrație: pasaj rutier peste o cale ferată electrificată"
+image: "/img/projects/Gurasada.png"
+imageAlt: "Model 3D al structurii metalice pentru pasaj peste calea ferată"
 keywords: ["pod cale ferata", "pasaj peste CF", "gabarit liber trecere", "proiectare pod feroviar", "structura metalica pod"]
 ---
 

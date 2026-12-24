@@ -4,8 +4,8 @@ description: "Lista completă a documentelor și studiilor necesare pentru un pr
 pubDate: 2026-09-18
 updatedDate: 2026-11-12
 category: "Ghiduri"
-image: "/img/blog/cover-documente-necesare-modernizare-drum-comunal.webp"
-imageAlt: "Ilustrație: drum comunal cu șanțuri și lista documentelor necesare"
+image: "/img/projects/ANINOASA.jpg"
+imageAlt: "Modernizare drumuri de interes local"
 keywords: ["modernizare drum comunal", "documente autorizatie drum", "studiu geotehnic drum", "certificat urbanism drum"]
 ---
 

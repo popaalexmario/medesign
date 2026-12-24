@@ -4,8 +4,8 @@ description: "Standardele vechi de încărcare sunt anulate, Eurocodurile nu se 
 pubDate: 2026-10-28
 updatedDate: 2026-12-05
 category: "Tehnic"
-image: "/img/blog/cover-stas-3221-vs-eurocod-incarcari-poduri.webp"
-imageAlt: "Ilustrație: convoi de vehicule grele pe un pod pe grinzi"
+image: "/img/projects/pod%20gogosu.jpg"
+imageAlt: "Pod existent evaluat la încărcările din trafic"
 keywords: ["STAS 3221-86", "clasa E de incarcare", "SR EN 1991-2", "Eurocod poduri", "evaluare poduri existente", "convoaie tip"]
 ---
 

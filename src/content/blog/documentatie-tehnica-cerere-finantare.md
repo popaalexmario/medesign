@@ -3,8 +3,8 @@ title: "Ce documentație tehnică cere un dosar de finanțare"
 description: "Unde se blochează dosarele din motive tehnice, ce trebuie pregătit înainte de depunere și ce se poate rezolva după semnarea contractului."
 pubDate: 2026-10-25
 category: "Ghiduri"
-image: "/img/blog/cover-documentatie-tehnica-cerere-finantare.webp"
-imageAlt: "Ilustrație: dosar cu piese desenate, deviz și termen limită"
+image: "/img/projects/CRAIOVA.png"
+imageAlt: "Plan de situație pentru un proiect de infrastructură finanțat"
 keywords: ["dosar finantare infrastructura", "documentatie cerere finantare", "studiu de fezabilitate finantare", "indicatori tehnico-economici"]
 ---
 

@@ -3,8 +3,8 @@ title: "Asistența tehnică: ce face proiectantul după ce predă proiectul"
 description: "Ce cuprinde asistența tehnică pe șantier după CATUC, ce e obligatoriu, de ce rămâne la proiectant și unde se termină răspunderea lui."
 pubDate: 2026-11-16
 category: "Ghiduri"
-image: "/img/blog/cover-asistenta-tehnica-proiectant-santier.webp"
-imageAlt: "Ilustrație: plan de execuție și o săpătură verificată înainte de betonare"
+image: "/img/projects/dn7.webp"
+imageAlt: "Lucrări de protecție a unui versant stâncos lângă un drum național"
 keywords: ["asistenta tehnica proiectant", "asistenta tehnica santier", "dispozitie de santier", "faze determinante", "CATUC art. 521"]
 ---
 
@@ -39,6 +39,10 @@ Formalizează totul prin dispoziții de șantier și note de constatare. Și par
 Proiectul stabilește fazele de execuție determinante (art. 426 alin. (1) lit. f)): momentele în care o lucrare urmează să fie acoperită și nu mai poate fi verificată ulterior. Fundul săpăturii înainte de turnarea fundației. Armătura înainte de betonare. Ancorajele înainte de injectare.
 
 La fiecare, proiectantul de specialitate e prezent și semnează. Dacă nu vine nimeni, constructorul fie așteaptă, fie continuă pe răspunderea lui. Ambele variante costă.
+
+![Platformă de lucru la înălțime pe un versant stâncos de lângă drum](/img/blog/foto/dn7-versant-platforma.webp)
+
+*Lucrări pe un versant stâncos. Soluția se adaptează la condițiile găsite pe fiecare sector.*
 
 ## Unde se termină răspunderea
 
