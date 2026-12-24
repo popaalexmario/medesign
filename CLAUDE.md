@@ -143,6 +143,9 @@ eroare se vede.
 - Expertiza obligatorie: art. 437 alin. (2); intervenții pe existent doar cu
   expertiză: art. 438. Foraje geotehnice fără AC: art. 299 alin. (9)–(10).
 - NP 074-2022 (documentații geotehnice): Ordinul MDLPA nr. 27/2023, M. Of. 56/2023.
+- HG 907/2016 (citită dec. 2026): obiectiv mixt = SF completat cu elemente DALI (art. 5, 8), nu două documentații; CU și avizele
+  fac parte din SF/DALI (art. 7); PT după aprobarea indicatorilor și emiterea AC (art. 5 alin. (4)). Sub CATUC: SF obligatoriu la
+  fonduri publice (art. 492), DALI menționat încă la infrastructura de transport (art. 339–340).
 - Art. 577 alin. (1) listează cine rămâne sub **HG 907/2016**.
 - **Legea 50/1991 abrogată integral** și **Legea 10/1995 abrogată aproape
   integral** (rămân doar art. 10 și 41) de CATUC, la 25.08.2026. Nu le cita ca

@@ -1,106 +1,103 @@
 ---
-title: "SF, DALI sau PT? Ghidul documentațiilor de proiectare"
-description: "Diferența dintre Studiu de Fezabilitate, DALI și Proiect Tehnic, explicată pe înțelesul beneficiarului. Ce documentație îți trebuie și în ce ordine."
+title: "Ce înseamnă SF, DALI și PT și ce documentație îți trebuie"
+description: "SF pentru ce construiești de la zero, DALI pentru ce există deja, PT pentru execuție. Ce conține fiecare, în ce ordine se fac și ce a schimbat CATUC."
 pubDate: 2026-08-12
-updatedDate: 2026-11-12
+updatedDate: 2026-12-24
 category: "Ghiduri"
 image: "/img/projects/proiectare-drumuri.webp"
 imageAlt: "Planșă de proiectare pentru un drum"
-keywords: ["studiu de fezabilitate", "DALI", "proiect tehnic", "HG 907/2016", "documentatie proiectare drum"]
+keywords: ["DALI ce inseamna", "SF ce inseamna", "documentatie DALI", "continut cadru DALI", "studiu de fezabilitate", "proiect tehnic", "HG 907/2016"]
 ---
 
-Cea mai frecventă confuzie în discuțiile cu primăriile și consiliile județene e ce fel de documentație trebuie pentru un proiect. Diferența dintre un studiu de fezabilitate și o documentație DALI nu e formală. Alegerea greșită înseamnă timp pierdut și, uneori, o cerere de finanțare respinsă.
+SF este studiul de fezabilitate și se face pentru o investiție nouă. DALI înseamnă documentație de avizare a lucrărilor de intervenții și se face când lucrezi la ceva ce există deja, de exemplu un drum sau un pod care se reabilitează. PT este proiectul tehnic, după care se execută.
 
-> **Actualizare, octombrie 2026.** Din 25 august 2026 e în vigoare CATUC (Legea nr. 169/2026), care restructurează parcursul unui proiect pe stadii și înlocuiește DTAC cu PAC. Structura SF / DALI / PT descrisă mai jos rămâne aplicabilă proiectelor aflate în situațiile tranzitorii de la art. 577 alin. (1), detaliate la final. Pentru structura nouă, vezi [articolul despre fazele de proiectare după CATUC](/blog/faze-proiectare-catuc-stadii-proiect).
+SF și DALI stau pe aceeași treaptă: faci una sau cealaltă, apoi treci la autorizare și la PT. Alegerea greșită costă timp și, uneori, o cerere de finanțare respinsă.
 
-## Cadrul: HG 907/2016
+| Documentația | Când se face | La ce răspunde |
+|---|---|---|
+| SF | obiectiv nou | ce construim, unde și cu ce costuri |
+| DALI | construcție existentă, pe baza expertizei tehnice | cum intervenim și cu ce costuri |
+| DTAC, azi PAC | după aprobarea indicatorilor | ce se autorizează |
+| PT | înainte de execuție | cum se execută |
 
-Etapele de elaborare și conținutul documentațiilor tehnico-economice pentru investiții din fonduri publice au fost reglementate de HG nr. 907/2016. Actul stabilește ce documente trebuie și ce conține fiecare, și continuă să se aplice proiectelor aflate în derulare la data intrării în vigoare a CATUC.
-
-Ordinea generală: nota conceptuală, tema de proiectare, apoi studiul de fezabilitate sau DALI, apoi proiectul tehnic de execuție.
-
-## Nota conceptuală și tema de proiectare
-
-Înainte de orice documentație tehnică, beneficiarul face o notă conceptuală: necesitatea investiției, obiectivul urmărit, încadrarea în strategiile locale.
-
-Apoi tema de proiectare, care transformă necesitatea în cerințe concrete. Ce se vrea realizat, ce funcțiuni trebuie îndeplinite, ce constrângeri există.
-
-Par formalități. Nu sunt. Ele fixează cadrul întregului proiect, iar o temă vagă produce o documentație care nu răspunde nevoii reale. E genul de economie de efort care se plătește peste un an.
-
-## Studiul de fezabilitate: pentru ce nu există încă
-
-SF-ul se face când realizezi un obiectiv nou. Ceva ce nu e acolo în momentul de față.
-
-Un drum nou pe un traseu unde nu există cale de circulație. Un pod peste un curs de apă unde nu e nicio traversare. Un sens giratoriu într-o intersecție care acum e simplă, la nivel. O parcare publică pe teren liber.
-
-Studiul compară mai multe scenarii tehnico-economice și recomandă soluția optimă. Conține analiza amplasamentului, soluțiile posibile, devizul general și indicatorii tehnico-economici.
+> **Ce s-a schimbat în 2026.** Etapele de mai jos sunt cele din HG nr. 907/2016, pentru investițiile din fonduri publice. Din 25 august 2026 e în vigoare CATUC (Legea nr. 169/2026), care organizează proiectul pe stadii și înlocuiește DTAC cu PAC. Proiectele aflate în situațiile tranzitorii de la art. 577 alin. (1) merg mai departe pe regulile vechi. Vezi și [fazele de proiectare după CATUC](/blog/faze-proiectare-catuc-stadii-proiect).
 
 ## DALI: pentru ce există deja
 
-Documentația de avizare a lucrărilor de intervenții se face când intervii pe o construcție care există.
+HG nr. 907/2016 definește DALI ca documentație similară studiului de fezabilitate, elaborată pe baza expertizei tehnice a construcției existente (art. 9). Expertiza nu e o anexă opțională. Fără ea, DALI nu are pe ce să se sprijine.
 
-Modernizarea sau reabilitarea unui drum existent, chiar dacă e de pământ. Repararea sau consolidarea unui pod în exploatare. Refacerea unui zid de sprijin degradat. Lărgirea unei străzi.
+Aici intră modernizarea unui drum existent, consolidarea unui pod în exploatare, refacerea unui zid de sprijin degradat.
 
-Aici e diferența care contează: DALI cere obligatoriu expertiză tehnică prealabilă, întocmită de un expert atestat. Expertiza stabilește starea reală a construcției și soluțiile admisibile. Fără ea, documentația nu se poate elabora corect.
+Tot aici e cauza multor întârzieri. Beneficiarul contractează direct DALI, fără să prevadă expertiza, iar proiectul stă până se cumpără și ea.
 
-Și tot aici e cauza principală a întârzierilor. Beneficiarul contractează direct documentația, fără să prevadă expertiza, iar proiectul stă.
+### Ce conține o documentație DALI
 
-## Cum alegi
+Conținutul-cadru e în anexa nr. 5 la hotărâre și se poate adapta la specificul investiției. Pe scurt, partea scrisă are șapte capitole:
 
-Întrebarea e una singură: există deja construcția pe care intervin?
+1. Informații generale despre obiectiv
+2. Situația existentă și necesitatea intervenției
+3. Descrierea construcției existente, cu studiile de teren și regimul juridic
+4. Concluziile expertizei tehnice, cu minimum două soluții de intervenție
+5. Scenariile tehnico-economice, minimum două, cu analiza lor
+6. Scenariul recomandat și indicatorii tehnico-economici
+7. Certificatul de urbanism, avizele și acordurile
+
+Se adaugă devizul general și piesele desenate, pentru construcția existentă și pentru soluția propusă.
+
+## SF: pentru ce nu există încă
+
+Un drum pe un traseu nou. Un pod acolo unde nu e nicio traversare. O parcare publică pe teren liber.
+
+Studiul compară minimum două scenarii și recomandă, cu justificare, unul dintre ele. Scenariul recomandat cuprinde soluția tehnică, indicatorii tehnico-economici, certificatul de urbanism cu avizele necesare și strategia de exploatare și întreținere (art. 7).
+
+Indicatorii merită citiți cu atenție înainte de aprobare. Dacă valoarea crește mai târziu peste maximul aprobat, documentația se reface și aprobarea se reia, cu excepția actualizărilor permise de lege.
+
+## Cum alegi între SF și DALI
+
+Întrebarea e una singură: există deja construcția la care lucrezi?
 
 | Situația | Documentația |
 |---|---|
-| Drum de pământ care se asfaltează | DALI |
-| Drum nou, traseu nou | SF |
-| Pod existent care se repară | DALI, precedat de expertiză |
-| Pod nou | SF |
-| Trotuar nou pe o stradă existentă | SF pentru trotuar |
-| Stradă existentă reabilitată integral | DALI |
+| Drum existent care se modernizează | expertiză, apoi DALI |
+| Pod existent care se repară sau se consolidează | expertiză, apoi DALI |
+| Drum pe traseu nou | SF |
+| Pod nou, unde nu e traversare | SF |
+| Drum existent, plus un pod nou pe el | SF completat cu elemente din DALI |
 
-Atenție la situațiile mixte. Un proiect poate avea și intervenții pe existent, și obiecte complet noi. Atunci documentația se structurează pe obiecte, iar încadrarea se face separat pentru fiecare.
+Ultimul rând e cazul care încurcă cel mai des. Hotărârea îl numește obiectiv mixt și nu cere două documentații separate. Se face un studiu de fezabilitate, completat cu soluțiile și măsurile din expertiza construcției existente (art. 5 alin. (1) lit. c) și art. 8).
 
-![Drumul unei documentații: SF pentru ce e nou, expertiză și DALI pentru ce există](/img/blog/schite/sf-dali-alegere.svg)
+![Etapele unei documentații publice: notă conceptuală, SF sau DALI, indicatori, autorizare, proiect tehnic](/img/blog/schite/sf-dali-etape.svg)
 
 *Schemă după HG nr. 907/2016, pentru proiectele rămase în regimul ei.*
 
-## Proiectul tehnic de execuție
+## Înainte de SF sau DALI
 
-După aprobarea indicatorilor tehnico-economici din SF sau DALI și după ce ai finanțarea, urmează proiectul tehnic de execuție.
+Beneficiarul aprobă întâi două documente: nota conceptuală și tema de proiectare. Prima spune de ce e nevoie de investiție. A doua transformă nevoia în cerințe concrete.
 
-Pe baza lui se execută efectiv lucrarea. Conține memorii tehnice pe specialități, breviare de calcul, caiete de sarcini, liste de cantități, planuri și detalii.
+Par formalități, dar fără ele documentația nici nu poate începe (art. 5 alin. (2)). Iar o temă vagă produce o documentație care nu răspunde nevoii reale. Economia asta de efort se plătește peste un an.
 
-SF-ul și DALI răspund la ce și de ce. Proiectul tehnic răspunde la cum.
+## Autorizarea și proiectul tehnic
 
-## Documentația pentru autorizare
+Documentația pentru autorizare se numea DTAC. Sub CATUC se numește PAC, proiectul pentru autorizarea construirii, iar DTAD, pentru desființare, a devenit PAD. Formularele noi sunt aprobate prin Ordinul MDLPA nr. 975/2026.
 
-În paralel există documentația pentru autorizarea executării lucrărilor de construire, reglementată până la 25 august 2026 de Legea nr. 50/1991, acum abrogată și înlocuită de CATUC, și cunoscută până atunci ca DTAC.
+Proiectul tehnic de execuție dezvoltă soluția aprobată în SF sau DALI. Conține memorii pe specialități, caiete de sarcini, liste de cantități, graficul de realizare și planșele. Detaliile de execuție se fac, de regulă, odată cu el și îi aparțin (art. 12).
 
-Nu înlocuiește proiectul tehnic. E un extras din el, făcut special pentru obținerea autorizației. Conținutul e stabilit prin lege și urmărește conformitatea cu documentațiile de urbanism și cu avizele.
+Pe HG nr. 907/2016, elaborarea lui e condiționată de două lucruri: indicatorii să fie aprobați și autorizația de construire să fie emisă (art. 5 alin. (4)).
 
-Ordinea practică: certificat de urbanism, avize, documentație pentru autorizare, autorizație de construire.
-
-O precizare de denumire: sub CATUC, DTAC a devenit PAC, Proiectul pentru Autorizarea Construirii, iar DTAD a devenit PAD. Pentru proiectele noi se folosesc denumirile astea și formularele aprobate prin Ordinul MDLPA nr. 975/2026.
-
-## Verificarea de proiect
-
-Documentațiile se verifică de verificatori de proiecte atestați, pe cerințele fundamentale aplicabile: rezistență mecanică și stabilitate, siguranță în exploatare și celelalte, după specificul lucrării.
-
-Nu e o formalitate administrativă. Până la 25 august 2026 o cerea Legea nr. 10/1995. Acum o cere CATUC, pe patru niveluri legate de clasa de consecințe, iar proiectele încadrate în CC1 nu mai au obligația verificării (art. 440). Diferențele, în articolul despre [expertiză și verificare](/blog/expertiza-tehnica-vs-verificare-proiect).
+Proiectele se verifică de verificatori atestați. Sub CATUC, nivelul verificării depinde de [clasa de consecințe](/blog/categoria-importanta-clase-consecinte), iar la CC1 verificarea nu mai e obligatorie (art. 440). Ce face verificatorul și ce face expertul, în articolul despre [expertiză și verificare](/blog/expertiza-tehnica-vs-verificare-proiect).
 
 ## Ordinea, pentru o primărie
 
-1. Stabilești clar ce vrei (notă conceptuală, temă de proiectare)
-2. Verifici dacă intervii pe existent sau construiești nou
-3. Dacă intervii pe existent, comanzi întâi expertiza tehnică
-4. Comanzi SF sau DALI, după caz
-5. Aprobi indicatorii tehnico-economici
-6. Obții certificatul de urbanism și avizele
-7. Comanzi proiectul tehnic și documentația pentru autorizare
-8. Asiguri verificarea de proiect
-9. Obții autorizația
+1. Aprobi nota conceptuală și tema de proiectare
+2. Verifici dacă intervii pe existent, construiești nou sau ai un obiectiv mixt
+3. Dacă există o construcție, comanzi întâi expertiza tehnică
+4. Obții certificatul de urbanism și comanzi studiile de teren
+5. Comanzi SF sau DALI, cu avizele cerute
+6. Aprobi indicatorii tehnico-economici
+7. Comanzi documentația pentru autorizare și obții autorizația
+8. Comanzi proiectul tehnic de execuție, cu verificarea lui
 
-Orice pas sărit se întoarce mai târziu, ca întârziere sau ca bani în plus.
+În practică, autorizarea și proiectul tehnic se contractează adesea împreună. Ordinea de mai sus rămâne însă cea din hotărâre.
 
 ## Cine rămâne sub HG 907/2016
 
@@ -112,7 +109,13 @@ Acestora li se aplică legislația de la data la care a intervenit situația. Ad
 
 Art. 582 adaugă că procedurile de elaborare, avizare și autorizare începute anterior rămân sub dispozițiile de la data inițierii, iar certificatele de urbanism, avizele și autorizațiile emise înainte rămân valabile.
 
-Pentru investițiile pornite după 25 august 2026, parcursul se structurează pe cele șapte stadii introduse de CATUC.
+## Și investițiile noi, de după CATUC?
+
+Studiul de fezabilitate rămâne. CATUC îl face obligatoriu la investițiile finanțate integral sau parțial din fonduri publice (art. 492 alin. (2)), cu excepțiile de la alin. (3): intervențiile de urgență, reparațiile curente, întreținerea și lucrările făcute cu simplă notificare sau fără nicio formalitate.
+
+Nici termenul DALI nu a dispărut. La infrastructura de transport, Codul vorbește în continuare despre studiul de fezabilitate și despre documentația de avizare a lucrărilor de intervenții, pe care proiectul tehnic le dezvoltă (art. 339 și 340). Iar pentru intervențiile pe construcții existente cere în continuare expertiză tehnică (art. 437 și 438).
+
+Înainte să ceri oferte pentru un proiect nou, clarifică în tema de proiectare ce documentație aștepți și după ce regim.
 
 ## Dacă ești investitor privat
 
@@ -120,18 +123,12 @@ Structura SF / DALI, cu indicatori aprobați prin hotărâre, ține de investiț
 
 Și acolo partea de drumuri are locul ei. Planul de situație din PAC trebuie să arate cotele terenului amenajat, în cote absolute, și accesurile (anexa nr. 2 la CATUC). Dacă biroul de arhitectură nu are un inginer de drumuri în echipă, partea asta se poate preda separat. Ce acoperă, pe pagina serviciului de [proiectare drumuri și platforme](/servicii/proiectare-drumuri).
 
-## Cum ajutăm
+## Ce verificăm la început
 
-Elaborăm documentații în toate fazele și am trecut, pe proiecte reale, prin fiecare dintre situațiile de mai sus.
+Prima întrebare e dacă lucrăm la ceva nou sau la ceva existent. A doua, sub ce regim intră proiectul: CATUC sau HG nr. 907/2016. Răspunsurile se dau înainte de contractarea documentației, când o greșeală se corectează cu un telefon, nu cu un act adițional.
 
-Prima verificare pe care o facem e încadrarea: construcție nouă sau intervenție pe existent, regim CATUC sau HG 907/2016. Se face înainte de contractarea documentației, fiindcă e verificarea care previne cele mai scumpe întârzieri.
-
-Acoperim parcursul întreg. Pentru Comuna Aninoasa, județul Dâmbovița, am făcut DALI, documentația pentru autorizare și proiectul tehnic de execuție pentru modernizarea a 6 străzi locale. Pentru Podul de Fier din Lugoj, același traseu complet, pe o structură din 1902 clasată ca monument istoric.
-
-Coordonăm și studiile necesare, topografic, geotehnic, de trafic, hidrologic, plus expertiza acolo unde intervenția pe existent o cere. Documentațiile sunt verificate de verificatori atestați, iar asistența tehnică pe durata execuției intră în ce oferim.
-
-Dacă pregătești un proiect și nu ești sigur ce documentație îți trebuie, [scrie-ne](/contact) și îți spunem ce pași sunt necesari.
+Dacă ai o temă de proiectare sau măcar o descriere a lucrării, [trimite-ne-o](/contact) și îți spunem ce documentație îți trebuie.
 
 ---
 
-**Surse.** Dispozițiile tranzitorii de la art. 577 și 582 și conținutul-cadru al PAC (anexa nr. 2) se regăsesc în [textul Legii nr. 169/2026 publicat în Monitorul Oficial, Partea I, nr. 661 din 10 august 2026](https://www.aicps.ro/media/content/2026-08/monitorul-oficial-partea-i-nr-661-10-august-2026-catuc_6a8d68372f0fc.pdf). Structura SF / DALI / PT rămâne cea din HG nr. 907/2016. Formularele noi de autorizare sunt aprobate prin Ordinul MDLPA nr. 975/2026, publicat în Monitorul Oficial nr. 711 din 26 august 2026.
+**Surse.** [HG nr. 907/2016](https://lege5.ro/gratuit/geztsmrxgy2a/hotararea-nr-907-2016-privind-etapele-de-elaborare-si-continutul-cadru-al-documentatiilor-tehnico-economice-aferente-obiectivelor-proiectelor-de-investitii-finantate-din-fonduri-publice), art. 5, 7–9, 12 și anexa nr. 5. Dispozițiile tranzitorii de la art. 577 și 582 și conținutul-cadru al PAC (anexa nr. 2) se regăsesc în [textul Legii nr. 169/2026 publicat în Monitorul Oficial, Partea I, nr. 661 din 10 august 2026](https://www.aicps.ro/media/content/2026-08/monitorul-oficial-partea-i-nr-661-10-august-2026-catuc_6a8d68372f0fc.pdf). Tot acolo sunt art. 338–340, 437, 438, 440 și 492. Formularele noi de autorizare sunt aprobate prin Ordinul MDLPA nr. 975/2026, publicat în Monitorul Oficial nr. 711 din 26 august 2026.

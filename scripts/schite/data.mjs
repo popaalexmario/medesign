@@ -2,16 +2,16 @@
 // nu adăuga aici afirmații care nu sunt susținute în articol.
 export const DIAGRAMS = [
   {
-    file: 'sf-dali-alegere', kind: 'steps', cols: 1,
+    file: 'sf-dali-etape', kind: 'steps', cols: 1,
     title: 'SF sau DALI: drumul unei documentații',
     subtitle: 'Pentru proiectele rămase sub HG nr. 907/2016',
     steps: [
       { t: 'Nota conceptuală și tema de proiectare', s: 'beneficiarul spune ce vrea să obțină' },
-      { t: 'Obiectiv nou → studiu de fezabilitate (SF)', s: 'pentru ce nu există încă: drum nou, pod nou' },
-      { t: 'Construcție existentă → expertiză tehnică, apoi DALI', s: 'expertiza stabilește starea și soluțiile admisibile', hi: true },
+      { t: 'Există deja o construcție? Întâi expertiza tehnică', s: 'stabilește starea reală și soluțiile admisibile', hi: true },
+      { t: 'SF sau DALI, cu certificatul de urbanism și avizele', s: 'nou: SF · existent: DALI · mixt: SF completat cu elemente din DALI' },
       { t: 'Aprobarea indicatorilor tehnico-economici', s: 'prin hotărâre a autorității deliberative' },
-      { t: 'Proiectul tehnic de execuție și documentația pentru autorizare', s: 'sub CATUC, DTAC a devenit PAC' },
-      { t: 'Verificarea de proiect, apoi autorizația de construire' },
+      { t: 'Documentația pentru autorizare și autorizația de construire', s: 'sub CATUC, DTAC a devenit PAC' },
+      { t: 'Proiectul tehnic de execuție, verificat', s: 'dezvoltă soluția aprobată în SF sau DALI' },
     ],
   },
   {
