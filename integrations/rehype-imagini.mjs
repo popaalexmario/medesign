@@ -19,6 +19,10 @@ export default function rehypeImagini() {
     const walk = (node) => {
       node.children?.forEach((c, i) => {
         if (c.tagName === 'img' && c.properties?.src?.startsWith('/')) jobs.push([node, i, c]);
+        // Tabelele late se derulează în cadrul lor, nu lățesc pagina pe telefon.
+        if (c.tagName === 'table') {
+          node.children[i] = { type: 'element', tagName: 'div', properties: { style: 'overflow-x:auto', tabIndex: 0, role: 'group', ariaLabel: 'Tabel, se poate derula pe orizontală' }, children: [c] };
+        }
         walk(c);
       });
     };

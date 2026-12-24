@@ -214,6 +214,15 @@ export const scenes = {
       <path d="M600 500c30-40 50 20 80-10s40-20 60 0" ${s(Y, 4)}/>
       <path d="M900 200l-120 200-8 40 32-24 120-200z" ${s(Y, 4)}/>`,
   },
+  'drum-comunal-judetean-national-diferente': {
+    alt: 'Ilustrație: trei drumuri de lățimi diferite, marcate DN, DJ și DC',
+    svg: `
+      <path d="M60 520h1080" ${s(M, 3)}/>
+      <path d="M100.0 520L212.2 230M440.0 520L327.8 230" ${s(L, 5)}/><path d="M270 520V230" stroke="${W}" stroke-width="5" stroke-dasharray="34 24" fill="none"/><rect x="208" y="118" width="124" height="70" rx="10" ${s(L, 5)}/><text x="270" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">DN</text>
+      <path d="M525.0 520L607.5 230M775.0 520L692.5 230" ${s(L, 5)}/><path d="M650 520V230" stroke="${W}" stroke-width="5" stroke-dasharray="34 24" fill="none"/><rect x="588" y="118" width="124" height="70" rx="10" ${s(L, 5)}/><text x="650" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">DJ</text>
+      <path d="M875.0 520L931.1 230M1045.0 520L988.9 230" ${s(L, 5)}/><rect x="898" y="118" width="124" height="70" rx="10" ${s(Y, 5)}/><text x="960" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">DC</text>
+`,
+  },
   'gard-la-strada-imprejmuire-autorizatie': {
     alt: 'Ilustrație: gard la stradă cu poartă, limita proprietății și marginea drumului public',
     svg: `

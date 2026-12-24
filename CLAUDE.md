@@ -146,6 +146,10 @@ eroare se vede.
 - HG 907/2016 (citită dec. 2026): obiectiv mixt = SF completat cu elemente DALI (art. 5, 8), nu două documentații; CU și avizele
   fac parte din SF/DALI (art. 7); PT după aprobarea indicatorilor și emiterea AC (art. 5 alin. (4)). Sub CATUC: SF obligatoriu la
   fonduri publice (art. 492), DALI menționat încă la infrastructura de transport (art. 339–340).
+- OG 43/1997 (forma la zi citită pe legislatie.just.ro prin Firecrawl, dec. 2026; pagina gratuită lege5 e forma din 1998, nu o folosi):
+  garduri în localități rurale 13/12/10 m din ax DN/DJ/DC (art. 19 alin. (4)); schimbarea categoriei art. 12; preluare temporară art. 22^1.
+  Lățimi: Ordinul MT 1296/2017 pct. 2.6 și anexa 1 (platformă/carosabil): 8/6, 7/5,50, 5/4, vicinal 3,50/2,75. Nu se aplică
+  străzilor și drumurilor private (pct. 1.3).
 - Art. 577 alin. (1) listează cine rămâne sub **HG 907/2016**.
 - **Legea 50/1991 abrogată integral** și **Legea 10/1995 abrogată aproape
   integral** (rămân doar art. 10 și 41) de CATUC, la 25.08.2026. Nu le cita ca
