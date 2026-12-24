@@ -54,7 +54,7 @@ Iar de la 1 ianuarie 2027, pentru parcările exterioare de peste 500 mp asociate
 
 Oricât de bun e studiul, terenul are surprize între foraje. De aceea proiectul stabilește faze determinante la fundul săpăturii, unde proiectantul și, după caz, geotehnicianul confirmă că terenul găsit corespunde celui din studiu. Dacă nu, soluția se adaptează prin [asistență tehnică](/blog/asistenta-tehnica-proiectant-santier).
 
-Pe lucrările de versant, cum a fost protecția versanților pe DN7 în defileul Oltului, adaptarea la condițiile reale descoperite la execuție face parte din proiect, nu e o abatere de la el ([proiectul](/portofoliu/dn7-versanti-valcea)).
+Pe lucrările de versant, adaptarea la condițiile reale descoperite la execuție face parte din proiect. Nu e o abatere de la el. O spunem din experiența unor astfel de lucrări.
 
 Dacă trebuie să tai din bugetul unei documentații, taie din altă parte. Un foraj în plus costă cât câțiva metri de beton. Un foraj lipsă poate costa tot zidul.
 

@@ -3,8 +3,8 @@ title: "Apa și infrastructura: afuieri, apărări de mal, avize"
 description: "De ce podurile peste râuri cad de jos în sus, ce lucrări hidrotehnice însoțesc un drum sau un pod și ce cere Legea apelor înainte de execuție."
 pubDate: 2026-11-12
 category: "Tehnic"
-image: "/img/blog/cover-craiova-casetare.webp"
-imageAlt: "Vedere aeriană a casetării canalului Craiovița în execuție, Craiova"
+image: "/img/blog/cover-amenajari-hidrotehnice-poduri-drumuri.webp"
+imageAlt: "Ilustrație: secțiune printr-un râu cu maluri apărate și un pod deasupra nivelului de calcul"
 keywords: ["afuiere pod", "aparare de mal", "aviz gospodarirea apelor", "amenajari hidrotehnice", "regularizare albie", "traversare curs de apa"]
 ---
 
@@ -50,11 +50,13 @@ Mai e art. 26 alin. (2), pe care orice administrator de pod ar trebui să-l cuno
 
 CATUC păstrează avizul de gospodărire a apelor în lista avizelor pentru autorizare (art. 266 alin. (2) lit. h)). Interzice construcțiile în albia minoră, dar face excepție pentru traversări, drumurile de traversare a albiilor și lucrările de gospodărire a apelor (art. 171 alin. (2)). Și permite ca autorizația pentru poduri și lucrări de gospodărire a apelor să se emită pentru mai multe imobile fără identificarea fiecăruia prin număr cadastral (art. 259 alin. (9)), ceea ce în albii, unde situația cadastrală e rar clară, ajută mult.
 
-## Ce am lucrat
+## Când apa și drumul împart același spațiu
 
-La Craiova am proiectat casetarea canalului Craiovița pe 1.800 m, sub o stradă nouă cu patru benzi. Caseta trebuia să răspundă simultan debitului de calcul și încărcărilor din trafic ([proiectul](/portofoliu/craiova-dolj)).
+Un canal casetat sub o stradă are două calcule de trecut în același timp: debitul și încărcările din trafic. O secțiune bună hidraulic, dar subdimensionată structural, nu ajută pe nimeni. Nici invers.
 
-La Bughea de Jos, în Argeș, malurile au fost amenajate cu ziduri de sprijin, iar pasarelele au fost poziționate în funcție de regimul apelor ([proiectul](/portofoliu/bughea-de-jos-arges)). La Fetești, pentru portul turistic de pe brațul Borcea, cotele platformei au fost stabilite în raport cu variația nivelurilor Dunării ([proiectul](/portofoliu/port-turistic-fetesti)).
+La maluri, cotele zidurilor de sprijin și ale traversărilor pornesc din nivelurile apei, nu din cota trotuarului. La fel și la o platformă de lângă un fluviu, unde nivelul variază mult de la un sezon la altul.
+
+Avem experiență în proiectarea unor lucrări similare: canale casetate, amenajări de maluri și platforme lângă apă.
 
 Serviciul e descris pe pagina de [amenajări hidrotehnice](/servicii/amenajari-hidrotehnice).
 

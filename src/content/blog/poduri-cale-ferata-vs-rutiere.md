@@ -3,8 +3,8 @@ title: "Poduri de cale ferată: ce diferă față de cele rutiere"
 description: "Încărcări, gabarit de liberă trecere, electrificare și execuție fără oprirea circulației. De ce un pod CF nu se proiectează ca unul de șosea."
 pubDate: 2026-10-25
 category: "Tehnic"
-image: "/img/projects/Gurasada.png"
-imageAlt: "Model 3D al structurii metalice pentru pasaj peste calea ferată"
+image: "/img/blog/cover-poduri-cale-ferata-vs-rutiere.webp"
+imageAlt: "Ilustrație: pasaj rutier peste o cale ferată electrificată"
 keywords: ["pod cale ferata", "pasaj peste CF", "gabarit liber trecere", "proiectare pod feroviar", "structura metalica pod"]
 ---
 
@@ -42,14 +42,8 @@ O cotă greșită nu se corectează pe șantier. Se corectează refăcând eleme
 
 La lucrările de pe coridoarele europene se adaugă cerințele finanțatorului și standardele asumate prin contractul de finanțare, peste normativele naționale.
 
-## De unde știm
+## Înainte de prima schiță
 
-Am elaborat detaliile de uzinare și execuție pentru pasajul superior de la km CF 506+217.83, din Tronsonul 3 Gurasada–Simeria, parte din reabilitarea liniei Frontieră–Curtici–Simeria pe Coridorul IV Pan-European. Beneficiar final CFR SA, documentația realizată pentru uzinatorul structurii metalice.
+Afli întâi gabaritul cerut, dacă linia e electrificată și ce ferestre de închidere se pot obține. Cele trei răspunsuri aleg, de fapt, structura.
 
-Detalii pe [pagina proiectului](/portofoliu/pasaj-gurasada-hunedoara).
-
-Dacă ai o lucrare care traversează calea ferată, [scrie-ne](/contact). Cunoaștem cerințele și lanțul de avizare.
-
----
-
-**Surse.** Stadiul și datele tronsonului Gurasada–Simeria, parte din reabilitarea liniei Frontieră–Curtici–Simeria, pe [pagina de proiect a CFR SA](https://cfr.ro/proiecte-pt-stadiu-implementare-km614-gurasada-simeria/).
+Dacă ai o lucrare care traversează calea ferată, [scrie-ne](/contact). Avem experiență în detaliile de uzinare și execuție pentru pasaje metalice, inclusiv peste calea ferată.

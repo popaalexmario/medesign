@@ -3,8 +3,8 @@ title: "Cum alegi un proiectant de infrastructură"
 description: "Ce verifici înainte să semnezi: atestări, experiență pe tipul tău de lucrare, ce intră în ofertă și semnalele care arată că o să ai probleme."
 pubDate: 2026-10-28
 category: "Ghiduri"
-image: "/img/projects/PASAJ%20MARAMURES.jpg"
-imageAlt: "Model 3D al unui pasaj rutier cu sens giratoriu și bretele"
+image: "/img/blog/cover-cum-alegi-un-proiectant-infrastructura.webp"
+imageAlt: "Ilustrație: trei oferte de proiectare comparate după conținut"
 keywords: ["alegere proiectant", "proiectant infrastructura", "verificator atestat", "expert tehnic atestat", "contract proiectare"]
 ---
 

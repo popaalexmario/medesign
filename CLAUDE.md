@@ -99,6 +99,8 @@ proiectare-parcare (art. 406 CATUC), specialitatea-drumuri, optimizare-reproiect
 Articolele NU descriu proiectele firmei (cerința lui Mario, nov. 2026): fără
 exemple din portofoliu, ci explicații generale despre utilitatea proiectului
 făcut de specialiști și a intrării în legalitate (art. 280, 301 CATUC).
+Precizare (24.12.2026): fără nume de proiecte, localități, beneficiari, linkuri sau poze din portofoliu, dar se lasă o frază de tipul
+„avem experiență în proiectarea unor lucrări similare”, doar unde e adevărat. Aplicat la toate articolele, inclusiv la coperte.
 OG 43/1997 art. 46 verificat pe legeaz.net (lege5 nu afișează articolul gratuit).
 
 ## Reguli de scriere pentru articole

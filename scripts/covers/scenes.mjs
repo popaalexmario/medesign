@@ -321,5 +321,64 @@ export const scenes = {
       <circle cx="560" cy="245" r="50" ${s(L, 4)}/><circle cx="640" cy="245" r="50" ${s(L, 4)}/>
       <path d="M600 120v70M584 174l16 18 16-18" ${s(Y, 5)}/>`,
   },
+  'amenajari-hidrotehnice-poduri-drumuri': {
+    alt: 'Ilustrație: secțiune printr-un râu cu maluri apărate și un pod deasupra nivelului de calcul',
+    svg: `
+      <path d="M80 300h240l110 210h340l110 -210h240" ${s(L, 4)}/><rect x="290" y="240" width="620" height="34" rx="6" ${s(Y, 5)}/><path d="M322 300l110 210M878 300l-110 210" ${s(Y, 8)}/><path d="M400 420q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0" ${s(M, 3)}/><path d="M390 350h420" ${s(M, 3)} stroke-dasharray="14 10"/>`,
+  },
+  'asistenta-tehnica-proiectant-santier': {
+    alt: 'Ilustrație: plan de execuție și o săpătură verificată înainte de betonare',
+    svg: `
+      <rect x="150" y="170" width="200" height="270" rx="6" ${s(L, 4)}/><path d="M180 220h140M180 256h100M180 292h140" ${s(M, 4)}/><path d="M430 330h100l70 170h280l70 -170h130" ${s(L, 4)}/><path d="M620 478h240M640 460v36M690 460v36M740 460v36M790 460v36M840 460v36" ${s(Y, 5)}/><circle cx="740" cy="270" r="52" ${s(Y, 5)}/><path d="M714 270l18 20l36 -40" ${s(Y, 6)}/>`,
+  },
+  'cum-alegi-un-proiectant-infrastructura': {
+    alt: 'Ilustrație: trei oferte de proiectare comparate după conținut',
+    svg: `
+      <rect x="200" y="180" width="200" height="270" rx="6" ${s(L, 4)}/><path d="M230 230h140M230 266h100M230 302h140" ${s(M, 4)}/><rect x="500" y="150" width="200" height="330" rx="6" ${s(Y, 4)}/><path d="M530 200h140M530 236h100M530 272h140" ${s(M, 4)}/><rect x="800" y="180" width="200" height="270" rx="6" ${s(L, 4)}/><path d="M830 230h140M830 266h100M830 302h140" ${s(M, 4)}/><path d="M560 420l28 28l56 -62" ${s(Y, 8)}/>`,
+  },
+  'documentatie-tehnica-cerere-finantare': {
+    alt: 'Ilustrație: dosar cu piese desenate, deviz și termen limită',
+    svg: `
+      <path d="M220 190h150l40 40h290v270h-480z" ${s(L, 4)}/><path d="M290 310h330M290 360h260M290 410h330" ${s(M, 4)}/><circle cx="870" cy="350" r="110" ${s(Y, 6)}/><path d="M870 280v70l50 36" ${s(Y, 6)}/>`,
+  },
+  'documente-necesare-modernizare-drum-comunal': {
+    alt: 'Ilustrație: drum comunal cu șanțuri și lista documentelor necesare',
+    svg: `
+      <path d="M120 520L330 180M560 520L400 180" ${s(L, 4)}/><path d="M345 520L365 180" stroke="${W}" stroke-width="5" stroke-dasharray="34 24" fill="none"/><path d="M70 520L305 180M610 520L425 180" ${s(M, 3)}/><rect x="720" y="170" width="44" height="44" rx="6" ${s(Y, 5)}/><path d="M730 192l10 12l18 -22" ${s(Y, 5)}/><path d="M800 192h260" ${s(L, 5)}/><rect x="720" y="258" width="44" height="44" rx="6" ${s(Y, 5)}/><path d="M730 280l10 12l18 -22" ${s(Y, 5)}/><path d="M800 280h200" ${s(L, 5)}/><rect x="720" y="346" width="44" height="44" rx="6" ${s(Y, 5)}/><path d="M730 368l10 12l18 -22" ${s(Y, 5)}/><path d="M800 368h260" ${s(L, 5)}/><rect x="720" y="434" width="44" height="44" rx="6" ${s(Y, 5)}/><path d="M730 456l10 12l18 -22" ${s(Y, 5)}/><path d="M800 456h200" ${s(L, 5)}/>`,
+  },
+  'expertiza-tehnica-pod-cand-este-obligatorie': {
+    alt: 'Ilustrație: pod cu fisuri marcate și puncte de investigare',
+    svg: `
+      <rect x="180" y="270" width="840" height="34" rx="6" ${s(L, 4)}/><path d="M380 304v150M820 304v150M350 454h60M790 454h60M180 270h-90M1020 270h90" ${s(L, 4)}/><path d="M560 272l12 12l-10 10l14 10M690 272l-8 14l12 16M386 350l16 24l-14 26" ${s(Y, 4)}/><circle cx="572" cy="287" r="56" ${s(Y, 5)}/><path d="M612 327l60 70" ${s(Y, 8)}/><path d="M180 500q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0" ${s(M, 3)}/>`,
+  },
+  'expertiza-tehnica-vs-verificare-proiect': {
+    alt: 'Ilustrație: pod existent examinat, alături de o planșă verificată',
+    svg: `
+      <rect x="110" y="300" width="420" height="28" rx="6" ${s(L, 4)}/><path d="M210 328v130M430 328v130M180 458h60M400 458h60" ${s(L, 4)}/><circle cx="330" cy="314" r="64" ${s(Y, 5)}/><path d="M376 360l56 62" ${s(Y, 8)}/><path d="M600 170v340" ${s(M, 3)} stroke-dasharray="14 10"/><rect x="740" y="160" width="260" height="330" rx="6" ${s(L, 4)}/><path d="M770 210h200M770 246h160M770 282h200" ${s(M, 4)}/><path d="M820 390l34 36l74 -82" ${s(Y, 9)}/>`,
+  },
+  'poduri-cale-ferata-vs-rutiere': {
+    alt: 'Ilustrație: pasaj rutier peste o cale ferată electrificată',
+    svg: `
+      <rect x="170" y="170" width="860" height="44" rx="6" ${s(Y, 5)}/><path d="M250 214v290M950 214v290M210 504h80M910 504h80" ${s(L, 4)}/><rect x="520" y="330" width="160" height="150" rx="6" ${s(L, 4)}/><rect x="540" y="352" width="120" height="50" rx="6" ${s(M, 3)}/><path d="M530 504h140M500 520h200M555 480v24M645 480v24" ${s(L, 4)}/><path d="M570 330l30 -38l30 38M320 288h560" ${s(L, 3)}/><path d="M480 504V268h240v236" ${s(M, 3)} stroke-dasharray="14 10"/>`,
+  },
+  'poduri-monument-istoric-interventii': {
+    alt: 'Ilustrație: pod metalic vechi, cu grindă cu zăbrele parabolică și nituri',
+    svg: `
+      <path d="M200 400H1000M200 400Q600 60 1000 400" ${s(Y, 6)}/><path d="M300 400V326M400 400V272M500 400V241M600 400V230M700 400V241M800 400V272M900 400V326" ${s(L, 4)}/><path d="M300 400L400 272M400 400L500 241M500 400L600 230M900 400L800 272M800 400L700 241M700 400L600 230" ${s(M, 3)}/><path d="M120 400h80v110M1080 400h-80v110" ${s(L, 4)}/><path d="M240 530q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0q20 -14 40 0t40 0" ${s(M, 3)}/><circle cx="300" cy="400" r="7" ${s(Y, 4)}/><circle cx="400" cy="400" r="7" ${s(Y, 4)}/><circle cx="500" cy="400" r="7" ${s(Y, 4)}/><circle cx="600" cy="400" r="7" ${s(Y, 4)}/><circle cx="700" cy="400" r="7" ${s(Y, 4)}/><circle cx="800" cy="400" r="7" ${s(Y, 4)}/><circle cx="900" cy="400" r="7" ${s(Y, 4)}/>`,
+  },
+  'proiectare-parcare-platforma-ce-decide': {
+    alt: 'Ilustrație: plan de parcare cu locuri, alee și direcția de scurgere a apei',
+    svg: `
+      <rect x="160" y="130" width="880" height="390" rx="6" ${s(M, 3)}/><path d="M220 130v120M320 130v120M420 130v120M520 130v120M620 130v120M720 130v120M820 130v120M920 130v120M220 520v-120M320 520v-120M420 520v-120M520 520v-120M620 520v-120M720 520v-120M820 520v-120M920 520v-120" ${s(L, 4)}/><rect x="538" y="150" width="64" height="86" rx="14" ${s(Y, 5)}/><rect x="738" y="412" width="64" height="86" rx="14" ${s(L, 4)}/><path d="M260 325h620M850 305l30 20l-30 20" ${s(Y, 5)}/><rect x="930" y="300" width="56" height="50" rx="6" ${s(Y, 4)}/><path d="M944 300v50M958 300v50M972 300v50" ${s(Y, 3)}/>`,
+  },
+  'reabilitarea-podurilor-de-ce-conteaza-acum': {
+    alt: 'Ilustrație: pod pe grinzi înainte și după reabilitare',
+    svg: `
+      <rect x="90" y="290" width="440" height="32" rx="6" ${s(M, 4)}/><path d="M190 322v140M430 322v140M160 462h60M400 462h60M280 292l10 12l-10 16M350 292l-8 14l12 14M192 370l14 22l-14 20" ${s(M, 4)}/><path d="M565 375h70M612 352l24 23l-24 23" ${s(Y, 6)}/><rect x="670" y="290" width="440" height="32" rx="6" ${s(Y, 5)}/><path d="M770 322v140M1010 322v140M740 462h60M980 462h60M670 290v-44h440v44M740 246v44M810 246v44M880 246v44M950 246v44M1020 246v44" ${s(L, 4)}/>`,
+  },
+  'stas-3221-vs-eurocod-incarcari-poduri': {
+    alt: 'Ilustrație: convoi de vehicule grele pe un pod pe grinzi',
+    svg: `
+      <rect x="180" y="330" width="840" height="34" rx="6" ${s(L, 4)}/><path d="M380 364v150M820 364v150M350 514h60M790 514h60M180 330h-90M1020 330h90" ${s(L, 4)}/><rect x="220" y="258" width="150" height="56" rx="6" ${s(Y, 4)}/><path d="M370 314h50v-34l-18 -22h-32" ${s(Y, 4)}/><circle cx="248" cy="320" r="12" ${s(Y, 4)}/><circle cx="278" cy="320" r="12" ${s(Y, 4)}/><circle cx="340" cy="320" r="12" ${s(Y, 4)}/><circle cx="398" cy="320" r="12" ${s(Y, 4)}/><rect x="500" y="258" width="150" height="56" rx="6" ${s(Y, 4)}/><path d="M650 314h50v-34l-18 -22h-32" ${s(Y, 4)}/><circle cx="528" cy="320" r="12" ${s(Y, 4)}/><circle cx="558" cy="320" r="12" ${s(Y, 4)}/><circle cx="620" cy="320" r="12" ${s(Y, 4)}/><circle cx="678" cy="320" r="12" ${s(Y, 4)}/><rect x="780" y="258" width="150" height="56" rx="6" ${s(L, 4)}/><path d="M930 314h50v-34l-18 -22h-32" ${s(L, 4)}/><circle cx="808" cy="320" r="12" ${s(L, 4)}/><circle cx="838" cy="320" r="12" ${s(L, 4)}/><circle cx="900" cy="320" r="12" ${s(L, 4)}/><circle cx="958" cy="320" r="12" ${s(L, 4)}/><path d="M300 420v50M284 452l16 18l16 -18M580 420v50M564 452l16 18l16 -18M740 420v50M724 452l16 18l16 -18" ${s(M, 4)}/>`,
+  },
 };
-

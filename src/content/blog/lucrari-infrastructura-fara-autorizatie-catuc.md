@@ -78,7 +78,7 @@ Art. 284 reglementează separat autorizarea lucrărilor de intervenție la imobi
 
 Dar pentru infrastructura din categoria asta, poduri clasate sau lucrări în zone protejate, regimul e mai restrictiv, nu mai permisiv. CATUC cere în plus ca verificarea tehnică a proiectelor de intervenție la construcții din Lista Monumentelor Istorice să fie făcută de verificatori atestați suplimentar în domeniul protejării monumentelor istorice, potrivit art. 440 alin. (5).
 
-Am lucrat la Podul de Fier peste Râul Timiș din Lugoj, structură din 1902, și la podul de pe strada Gladiolelor din Sibiu. Experiența spune clar: aici termenele se lungesc. Avizele de patrimoniu dictează calendarul.
+Am proiectat intervenții la poduri clasate, iar experiența spune clar: aici termenele se lungesc. Avizele de patrimoniu dictează calendarul.
 
 ![Trei întrebări pentru a afla dacă o lucrare la infrastructura de transport cere autorizație](/img/blog/schite/fara-autorizatie-trei-intrebari.svg)
 
@@ -106,7 +106,7 @@ Pentru situațiile de graniță, o întrebare pusă din timp autorității emite
 
 Elaborăm documentații pentru intervenții la infrastructura rutieră în toate fazele, și de câțiva ani lucrăm constant exact pe tipul ăsta de situații.
 
-Analizăm intervenția și spunem ce regim se aplică înainte să angajezi cheltuieli. Pentru protecția versanților pe DN 7, în județul Vâlcea, am elaborat proiectul tehnic de execuție și asigurăm asistența tehnică pe patru sectoare afectate de desprinderi de material care puneau în pericol circulația, așa că știm ce înseamnă să lucrezi unde intervenția nu poate aștepta.
+Analizăm intervenția și spunem ce regim se aplică înainte să angajezi cheltuieli. Sunt și situații care nu pot aștepta, cum sunt căderile de pietre pe carosabil. Tocmai acolo regimul lucrării trebuie clarificat repede și în scris. Am lucrat la protecția unor versanți de lângă drumuri circulate și știm ce înseamnă.
 
 Pentru sectoarele cu risc cunoscut facem documentația din timp. Și avem experiență pe structuri clasate, unde avizarea e o poveste mai lungă.
 

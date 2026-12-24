@@ -3,8 +3,8 @@ title: "Poduri monument istoric: expertiză, proiect și avize"
 description: "Ce se schimbă când podul e în Lista Monumentelor Istorice: atestări suplimentare, avizul Ministerului Culturii, termene și soluții admisibile."
 pubDate: 2026-11-12
 category: "Legislație"
-image: "/img/projects/POD%20LUGOJ.jpg"
-imageAlt: "Podul de Fier peste Râul Timiș din Lugoj, grindă cu zăbrele din 1902"
+image: "/img/blog/cover-poduri-monument-istoric-interventii.webp"
+imageAlt: "Ilustrație: pod metalic vechi, cu grindă cu zăbrele parabolică și nituri"
 keywords: ["pod monument istoric", "aviz ministerul culturii pod", "reabilitare pod istoric", "lista monumentelor istorice", "expert atestat monumente istorice"]
 ---
 
@@ -52,10 +52,6 @@ Aspectul exterior face parte din valoarea monumentului: parapeți, console, prof
 
 Iar capacitatea portantă are o limită pe care nu o forțezi. Uneori răspunsul corect e un pod istoric care rămâne pietonal sau cu restricție de tonaj, cu traficul greu mutat pe o structură nouă alături. E o decizie de administrator, dar proiectantul trebuie să o pună pe masă.
 
-![Calea Podului de Fier din Lugoj, între grinzile cu zăbrele](/img/blog/foto/lugoj-pod-fier-cale.webp)
-
-*Podul de Fier peste Timiș, Lugoj: grindă cu zăbrele din 1902, clasată monument istoric.*
-
 ## Ce diferă tehnic
 
 O structură metalică de peste o sută de ani nu se evaluează din tabele. Materialul nu corespunde oțelurilor normate azi, așa că rezistența se stabilește prin prelevări și încercări. Oboseala acumulată pe un secol de trafic trebuie estimată explicit. Documentația originală, dacă există, rar mai corespunde cu ce e în teren după intervențiile succesive.
@@ -66,11 +62,11 @@ Pentru capacitatea portantă a podurilor existente se aplică Metodologia din 20
 
 *Ordinea pașilor, cu temeiul fiecăruia.*
 
-## Ce am lucrat
+## Podul stă într-un cartier
 
-La Podul de Fier peste Râul Timiș din Lugoj, grindă cu zăbrele parabolică de 64,00 m din 1902, am elaborat DALI, documentația pentru autorizare și proiectul tehnic. Am pornit de la relevarea efectivă a structurii și de la expertiza tehnică. Detalii pe [pagina proiectului](/portofoliu/pod-fier-lugoj-timis).
+Multe poduri clasate sunt încă în folosință, în zone locuite. Soluția trebuie să respecte cerințele de patrimoniu, dar și să lase oamenii să treacă pe durata lucrărilor. O variantă provizorie de traversare se gândește odată cu proiectul, nu după semnarea contractului de execuție.
 
-La podul de pe strada Gladiolelor din Sibiu, în cartierul Terezian, reparația capitală a trebuit corelată cu cerințele de patrimoniu și cu un cartier locuit care nu putea rămâne fără traversare luni de zile. [Pagina proiectului](/portofoliu/pod-gladiolelor-sibiu).
+Avem experiență în proiectarea reabilitării unor poduri clasate, de la relevare la proiectul tehnic.
 
 Serviciul e descris pe pagina despre [intervenții la monumente istorice](/servicii/monumente-istorice).
 

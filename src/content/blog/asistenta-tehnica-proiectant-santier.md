@@ -3,8 +3,8 @@ title: "Asistența tehnică: ce face proiectantul după ce predă proiectul"
 description: "Ce cuprinde asistența tehnică pe șantier după CATUC, ce e obligatoriu, de ce rămâne la proiectant și unde se termină răspunderea lui."
 pubDate: 2026-11-16
 category: "Ghiduri"
-image: "/img/projects/dn7.webp"
-imageAlt: "Lucrări de protecție a versanților pe DN7, în defileul Oltului"
+image: "/img/blog/cover-asistenta-tehnica-proiectant-santier.webp"
+imageAlt: "Ilustrație: plan de execuție și o săpătură verificată înainte de betonare"
 keywords: ["asistenta tehnica proiectant", "asistenta tehnica santier", "dispozitie de santier", "faze determinante", "CATUC art. 521"]
 ---
 
@@ -40,10 +40,6 @@ Proiectul stabilește fazele de execuție determinante (art. 426 alin. (1) lit. 
 
 La fiecare, proiectantul de specialitate e prezent și semnează. Dacă nu vine nimeni, constructorul fie așteaptă, fie continuă pe răspunderea lui. Ambele variante costă.
 
-![Platformă de lucru la înălțime pe un versant stâncos de lângă DN7](/img/blog/foto/dn7-versant-platforma.webp)
-
-*Lucrări pe versant la DN7. Soluțiile s-au adaptat la condițiile găsite pe fiecare sector.*
-
 ## Unde se termină răspunderea
 
 Art. 426 alin. (4) e scurt: proiectantul nu răspunde de controlul calității lucrărilor de execuție. Acela e rolul dirigintelui de șantier și al responsabilului tehnic cu execuția.
@@ -56,7 +52,7 @@ Asta nu înseamnă că proiectantul privește de pe margine. Înseamnă că fiec
 
 Pe lucrările de versant, de consolidare sau de fundații la poduri, investigațiile din faza de proiectare nu pot acoperi tot terenul. Le acoperă cât se poate, cu foraje la distanțe rezonabile. Restul se vede la săpătură.
 
-Pe DN7, în defileul Oltului, am elaborat proiectul tehnic pentru protecția versanților pe patru sectoare și am asigurat asistența tehnică pe durata execuției. Soluțiile au fost adaptate la condițiile găsite efectiv pe fiecare sector, iar lucrările s-au încheiat cu aproximativ nouă luni înainte de termenul contractual. Detalii pe [pagina proiectului](/portofoliu/dn7-versanti-valcea).
+Pe un versant lung, configurația stâncii se schimbă de la un sector la altul, iar soluția trebuie adaptată pe fiecare. Un proiectant care răspunde repede ține lucrarea în grafic. Unul care tace o oprește. Am proiectat și am asistat astfel de lucrări pe drumuri aflate sub trafic.
 
 ## Și la lucrările mici
 
@@ -68,4 +64,4 @@ Un proiect bun fără asistență tehnică e jumătate de serviciu. Când compar
 
 ---
 
-**Surse.** [Codul amenajării teritoriului, urbanismului și construcțiilor (Legea nr. 169/2026)](https://lege5.ro/Gratuit/ge4tanjtgazti/codul-amenajarii-teritoriului-urbanismului-si-constructiilor-din-05082026), art. 293, 426 și 521. Datele despre finalizarea lucrărilor de pe DN7 provin din comunicarea publică a DRDP Craiova.
+**Surse.** [Codul amenajării teritoriului, urbanismului și construcțiilor (Legea nr. 169/2026)](https://lege5.ro/Gratuit/ge4tanjtgazti/codul-amenajarii-teritoriului-urbanismului-si-constructiilor-din-05082026), art. 293, 426 și 521.

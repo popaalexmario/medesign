@@ -3,8 +3,8 @@ title: "De ce reabilitarea podurilor nu mai poate fi amânată"
 description: "Podurile proiectate după normele vechi se confruntă cu încărcări mai severe. Ce înseamnă trecerea la Eurocoduri și cum se prelungește durata de viață."
 pubDate: 2026-10-22
 category: "Tehnic"
-image: "/img/projects/pod%20gladiolelor.png"
-imageAlt: "Reparație capitală la un pod existent"
+image: "/img/blog/cover-reabilitarea-podurilor-de-ce-conteaza-acum.webp"
+imageAlt: "Ilustrație: pod pe grinzi înainte și după reabilitare"
 keywords: ["reabilitare pod", "Eurocod poduri", "SR EN 1991-2", "STAS 3221", "capacitate portanta pod", "durata de existenta"]
 ---
 
@@ -58,19 +58,15 @@ Răspunsul nu se dă din fotografii. Se dă pe baza unei expertize care stabile�
 
 De multe ori reabilitarea unei structuri sănătoase în esență costă semnificativ mai puțin decât un pod nou și evită întreruperea lungă a circulației. Alteori nu se justifică economic. Diferența o stabilește evaluarea, nu intuiția.
 
-## Ce am lucrat
+## Fiecare pod e alt caz
 
-Podul de Fier peste Râul Timiș din Lugoj e o structură din 1902, monument istoric, cu grindă cu zăbrele parabolică de 64,00 m deschidere. Am făcut documentația DALI, documentația pentru autorizare și proiectul tehnic de execuție. La construcțiile clasate apare un nivel suplimentar de complexitate: soluțiile trebuie să fie compatibile cu valoarea culturală a obiectului, iar CATUC cere acum ca verificarea tehnică să fie făcută de verificatori atestați suplimentar în domeniul protejării monumentelor istorice.
+La construcțiile clasate apare un nivel suplimentar de complexitate: soluțiile trebuie să fie compatibile cu valoarea culturală a obiectului, iar CATUC cere verificatori atestați suplimentar în domeniul protejării monumentelor istorice.
 
-Podul de pe strada Gladiolelor din Sibiu, în cartierul Terezian, a fost o reparație capitală la o structură tot cu statut de monument.
+O structură suspendată cere alt tip de evaluare decât un pod cu grinzi. Iar un pod aflat pe un drum care se modernizează se tratează în aceeași documentație cu drumul, altfel cotele nu se potrivesc.
 
-La podul suspendat peste brațul Gogoșu, pentru Hidroelectrica SA, Sucursala Hidrocentrale Porțile de Fier, am făcut expertiza tehnică și documentația de avizare a lucrărilor de intervenție. O structură suspendată peste Dunăre cere alt tip de evaluare decât un pod cu grinzi.
+Avem experiență pe toate aceste tipuri de structuri, de la expertiză și DALI la proiectul tehnic.
 
-Pe DJ 101S, în Prahova, cele două poduri de pe traseu au intrat în aceeași documentație cu modernizarea celor 12,122 km de drum și cu consolidările de terasament.
-
-Iar pe infrastructura majoră am elaborat detaliile de uzinare și execuție pentru pasajul de pe A0 peste A2, la km 53+069, și pentru pasajul superior din Tronsonul 3 Gurasada–Simeria.
-
-Ce reiese din toate astea: nu există soluție standard pentru un pod existent. Fiecare structură are alcătuirea ei, istoricul ei de intervenții, degradările ei. Documentația care folosește la ceva începe cu relevare în teren, nu cu un proiect-tip adaptat.
+Nu există soluție standard pentru un pod existent. Fiecare structură are alcătuirea ei, istoricul ei de intervenții, degradările ei. Documentația care folosește la ceva începe cu relevare în teren, nu cu un proiect-tip adaptat.
 
 ## De ce program, nu urgențe
 

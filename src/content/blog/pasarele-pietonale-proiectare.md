@@ -49,9 +49,9 @@ Metal, beton sau lemn, fiecare cu avantajele lui. Metalul permite deschideri mar
 
 Alegerea ține și de cine o întreține. O primărie fără buget de revopsire periodică ar face bine să ceară o protecție durabilă de la început, cum e zincarea la cald, chiar dacă investiția inițială crește.
 
-## Unde am proiectat
+## Peste apă
 
-La Bughea de Jos, în Argeș, pasarelele fac parte dintr-un proiect de amenajare a malurilor, cu ziduri de sprijin și trotuare. Ele asigură traversări permanente peste cursul de apă, utilizabile indiferent de nivelul apei ([proiectul](/portofoliu/bughea-de-jos-arges)).
+La o pasarelă peste un râu, cota se stabilește după nivelul apei la viitură, nu după cota malului. Dacă malurile se amenajează în același timp, zidurile, trotuarele și pasarela se proiectează împreună. Altfel, capetele pasarelei nu se racordează cu nimic. Am proiectat pasarele exact în configurația asta.
 
 O pasarelă bună e una pe care nimeni nu o observă. Oamenii trec, nu simt nimic și nu se gândesc la ea. Dacă pregătești una, [scrie-ne](/contact) înainte să stabilești tema de proiectare. Atunci se decide aproape tot.
 

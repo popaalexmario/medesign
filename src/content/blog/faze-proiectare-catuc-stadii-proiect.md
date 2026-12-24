@@ -139,7 +139,7 @@ Prima verificare pe care o facem la orice solicitare e sub ce regim intră obiec
 
 Acoperim stadiile 1–4 integral, de la tema de proiectare și studiul de fezabilitate până la PAC și proiectul tehnic de execuție, cu studiile de teren coordonate prin colaboratori autorizați. Asistența tehnică prevăzută la art. 521 intră în contractul de proiectare, nu se adaugă ulterior.
 
-Pentru intervențiile la construcții clasate, unde CATUC cere verificatori atestați suplimentar, avem experiența proiectelor de la Lugoj și Sibiu.
+La construcțiile clasate, CATUC cere verificatori atestați suplimentar. Avem experiență pe astfel de poduri și îi prevedem de la început în calendar.
 
 *Materialul e o sinteză și nu înlocuiește consultarea textului integral al Legii nr. 169/2026. Pentru încadrarea unui proiect concret, situația se analizează de la caz la caz.*
 

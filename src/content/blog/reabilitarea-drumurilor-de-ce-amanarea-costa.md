@@ -22,7 +22,7 @@ Partea care surprinde: degradarea nu e proporțională cu traficul. O creștere 
 
 ## Apa, nu traficul
 
-Din proiectele pe care le-am făcut, cauza reală a degradării drumurilor locale nu e traficul în sine. E evacuarea proastă a apelor.
+La multe drumuri locale, cauza reală a degradării nu e traficul în sine. E evacuarea proastă a apelor.
 
 Mecanismul e mereu același. Șanțurile și rigolele se colmatează sau pur și simplu lipsesc. Apa stagnează la marginea carosabilului și pătrunde în structură. Terenul de fundare își pierde capacitatea portantă. Sub trafic apar deformații, apoi fisuri. Prin fisuri intră mai multă apă. Îngheț-dezghețul desprinde materialul și apar gropile.
 
@@ -64,17 +64,13 @@ Accesele și racordurile la proprietăți, la drumuri laterale, la obiective pub
 
 Și spațiul pietonal, trotuare și treceri în zonele locuite. Schimbă mult siguranța în interiorul localității.
 
-## Proiecte
+## De ce nu se proiectează pe bucăți
 
-La **Cozieni, județul Buzău**, am proiectat 13 drumuri locale și comunale însumând 10,35 km. Zonă de deal, unde tratarea unitară a scurgerii apelor pe toată rețeaua a fost elementul decisiv.
+Scurgerea apelor se rezolvă pe toată rețeaua, mai ales la deal. Un șanț bun pe o stradă nu folosește la nimic dacă apa n-are unde să meargă la capătul ei.
 
-La **Aninoasa, județul Dâmbovița**, 6 străzi locale pe 2,20 km, cu DALI, documentație pentru autorizare și proiect tehnic de execuție.
+Când pe traseu sunt poduri și terasamente instabile, ele intră în aceeași documentație cu drumul. La fel un canal acoperit de o stradă nouă, unde partea hidrotehnică poate cântări cât cea rutieră. Proiectate separat, lucrările ajung să nu se racordeze.
 
-Pe **DJ 101S, în Prahova**, modernizare și reabilitare pe 12,122 km, cu două poduri și consolidări de terasament în aceeași documentație. Un caz clar în care drumul, lucrările de artă și consolidările nu se pot trata separat.
-
-La **Craiova**, închiderea inelului de trafic din zona de sud: stradă nouă de 2,18 km cu patru benzi, casetarea canalului Craiovița pe 1.800 ml, trei sensuri giratorii, piste de biciclete și spații pietonale. Aici componenta hidrotehnică a cântărit cât cea rutieră.
-
-La **Onești, județul Bacău**, modernizarea infrastructurii pe zona străzilor Emil Rebreanu, Saturn, George Bacovia și Libertății, cu accent pe trotuare și parcări. Iar la **Alba Iulia**, un sens giratoriu la intersecția străzilor Regiment V Vânători, B-dul Ferdinand I și DN, cu două benzi de 5,50 m.
+Am proiectat modernizări de drumuri comunale, județene și de străzi urbane, inclusiv cu poduri și consolidări în aceeași documentație.
 
 ## Ce aduce CATUC aici
 

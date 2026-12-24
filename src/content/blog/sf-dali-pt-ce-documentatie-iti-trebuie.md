@@ -127,7 +127,7 @@ Structura SF / DALI, cu indicatori aprobați prin hotărâre, ține de investiț
 
 Prima întrebare e dacă lucrăm la ceva nou sau la ceva existent. A doua, sub ce regim intră proiectul: CATUC sau HG nr. 907/2016. Răspunsurile se dau înainte de contractarea documentației, când o greșeală se corectează cu un telefon, nu cu un act adițional.
 
-Dacă ai o temă de proiectare sau măcar o descriere a lucrării, [trimite-ne-o](/contact) și îți spunem ce documentație îți trebuie.
+Am elaborat studii de fezabilitate, DALI și proiecte tehnice pentru drumuri și poduri. Dacă ai o temă de proiectare sau măcar o descriere a lucrării, [trimite-ne-o](/contact) și îți spunem ce documentație îți trebuie.
 
 ---
 

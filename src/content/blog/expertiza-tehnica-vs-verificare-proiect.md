@@ -3,8 +3,8 @@ title: "Expertiză tehnică sau verificare de proiect? Nu sunt același lucru"
 description: "Expertul evaluează construcția, verificatorul controlează proiectul. Ce face fiecare, când e obligatoriu și ce schimbă cele patru niveluri de verificare din CATUC."
 pubDate: 2026-11-12
 category: "Ghiduri"
-image: "/img/projects/pod%20gogosu.jpg"
-imageAlt: "Pod suspendat peste brațul Gogoșu al Dunării"
+image: "/img/blog/cover-expertiza-tehnica-vs-verificare-proiect.webp"
+imageAlt: "Ilustrație: pod existent examinat, alături de o planșă verificată"
 keywords: ["expertiza tehnica", "verificare proiect", "verificator atestat", "expert tehnic atestat", "niveluri de verificare CATUC", "NVP"]
 ---
 
@@ -60,7 +60,7 @@ La monumentele istorice, ambele cer o atestare suplimentară în protejarea monu
 
 Dacă ai un pod vechi și vrei să afli dacă mai poate fi folosit, comanzi expertiză. Dacă ai un proiect gata și trebuie să-l depui, comanzi verificare. Expertizarea unui proiect e excepția, nu regula.
 
-La podul suspendat peste brațul Gogoșu, pentru Hidroelectrica, am făcut expertiza tehnică și documentația de avizare a lucrărilor de intervenție ([proiectul](/portofoliu/pod-gogosu-ostrovul-mare)). Coordonăm expertiza prin experți atestați, ca beneficiarul să nu caute singur fiecare specialist. Mai multe pe pagina de [expertize tehnice](/servicii/expertize-tehnice).
+Avem experiență în expertizarea podurilor existente și în documentațiile de intervenție care urmează după ea. Coordonăm expertiza prin experți atestați, ca beneficiarul să nu caute singur fiecare specialist. Mai multe pe pagina de [expertize tehnice](/servicii/expertize-tehnice).
 
 Nu ești sigur ce document îți lipsește? [Descrie-ne situația](/contact) în două rânduri.
 

@@ -48,11 +48,9 @@ Apele pluviale. Un giratoriu e o suprafață mare, cu pante în mai multe direc�
 
 Și iluminatul. Un giratoriu neluminat noaptea, pe un drum în afara localității, e periculos tocmai prin forma lui.
 
-## Ce am proiectat
+## Lățimea se decide după cine trece
 
-La Alba Iulia, la intersecția dintre strada Regiment V Vânători, bulevardul Ferdinand I și drumul național, am elaborat documentația de avizare pentru un sens giratoriu cu două benzi de 5,50 m. Lățimea benzilor a fost dimensionată pentru traficul estimat și pentru vehiculele grele care tranzitează drumul național ([proiectul](/portofoliu/alba-iulia)).
-
-La Craiova, noua arteră din sudul orașului are trei sensuri giratorii, integrate de la început în profilul străzii împreună cu pistele de biciclete și trotuarele ([proiectul](/portofoliu/craiova-dolj)).
+Pe un drum național, benzile inelului se dimensionează pentru traficul estimat și pentru vehiculele grele care îl tranzitează. Pe o stradă nouă, giratoriul se integrează de la început în profil, împreună cu pistele de biciclete și trotuarele. Avem experiență în proiectare pentru ambele situații.
 
 Pe un drum național, soluția trebuie corelată și cu administratorul drumului. Despre cine răspunde de fiecare categorie de drum, am scris în articolul despre [drumurile comunale, județene și naționale](/blog/drum-comunal-judetean-national-diferente).
 

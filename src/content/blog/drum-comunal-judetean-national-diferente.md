@@ -109,7 +109,7 @@ Inventarul domeniului public al comunei sau al județului. Hotărârea de clasif
 
 Sună a lucruri pentru juristul primăriei, nu pentru proiectant. Până când ajung să blocheze un proiect deja plătit.
 
-Pentru ce documente îți trebuie efectiv la o modernizare, vezi articolul despre [drumurile comunale](/blog/documente-necesare-modernizare-drum-comunal). Dacă nu știi sigur în ce categorie e drumul, întreabă la administrator înainte să comanzi ceva. Răspunsul scris îți folosește oricum la dosar.
+Pentru ce documente îți trebuie efectiv la o modernizare, vezi articolul despre [drumurile comunale](/blog/documente-necesare-modernizare-drum-comunal). Avem experiență în proiectarea pe toate cele trei categorii. Dacă nu știi sigur în ce categorie e drumul, întreabă la administrator înainte să comanzi ceva. Răspunsul scris îți folosește oricum la dosar.
 
 ---
 

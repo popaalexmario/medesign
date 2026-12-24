@@ -3,8 +3,14 @@ title: "Rosturi, aparate de reazem, hidroizolație: unde începe un pod să moar
 description: "Piesele mici ale unui pod cedează primele și, neînlocuite la timp, iau structura cu ele. Ce se degradează, de ce și ce se face fără reparație capitală."
 pubDate: 2026-11-26
 category: "Tehnic"
-image: "/img/projects/pod%20gladiolelor.png"
-imageAlt: "Podul de pe strada Gladiolelor din Sibiu"
+image: "/img/blog/foto/rost-dilatatie-pod.webp"
+imageAlt: "Rost de dilatație metalic pe carosabilul unui pod"
+imageCredit:
+  caption: "Rost de dilatație pe podul peste Dunăre de la Krems, Austria."
+  author: "GT1976"
+  source: "https://commons.wikimedia.org/wiki/File:2018-10-22_%28835%29_Bridge_expansion_joint_at_Donaubrücke_in_Krems_an_der_Donau,_Austria.jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 keywords: ["aparate de reazem pod", "rost de dilatatie pod", "hidroizolatie pod", "intretinere pod", "degradare pod beton"]
 ---
 
@@ -21,10 +27,6 @@ Un rost de dilatație permite tablierului să se lungească vara și să se scur
 Și nu e apă curată. Iarna e apă cu sare de la deszăpezire. Ajunge pe capetele grinzilor, pe banchetele culeelor, pe pile. Betonul se îmbibă, armătura începe să ruginească, rugina își mărește volumul și sparge stratul de acoperire. De afară se vede ca o pată maronie, apoi ca o bucată de beton căzută și armătura goală.
 
 Cele mai multe degradări serioase pe care le vezi la culeele podurilor vechi sunt exact sub rosturi. Nu e o coincidență.
-
-![Rost de dilatație metalic pe carosabilul unui pod](/img/blog/foto/rost-dilatatie-pod.webp)
-
-*Rost de dilatație pe podul peste Dunăre de la Krems, Austria. Foto: [GT1976](https://commons.wikimedia.org/wiki/File:2018-10-22_%28835%29_Bridge_expansion_joint_at_Donaubrücke_in_Krems_an_der_Donau,_Austria.jpg), licență [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Wikimedia Commons.*
 
 ## Hidroizolația
 
@@ -54,7 +56,7 @@ La lucrările inginerești, CATUC permite fără autorizație de construire înt
 
 Când betonul s-a desprins pe suprafețe mari și armătura și-a pierdut o parte din secțiune, nu mai vorbim de întreținere. Atunci e nevoie de [expertiză tehnică](/blog/expertiza-tehnica-pod-cand-este-obligatorie), iar intervenția devine reparație capitală sau consolidare.
 
-Podul de pe strada Gladiolelor din Sibiu e un exemplu de reparație capitală, fundamentată pe expertiză și proiectată în fazele de autorizare și execuție ([proiectul](/portofoliu/pod-gladiolelor-sibiu)).
+Am proiectat reparații capitale la poduri existente, pornind de la expertiză, așa că știm cât de repede se ajunge aici dintr-un rost lăsat să curgă.
 
 Pentru un administrator de poduri, regula e simplă: uită-te sub pod, nu doar pe el. O inspecție vizuală pe an, cu fotografii păstrate de la an la an, arată degradarea înainte să devină scumpă.
 

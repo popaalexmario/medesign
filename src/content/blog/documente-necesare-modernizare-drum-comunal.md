@@ -4,8 +4,8 @@ description: "Lista completă a documentelor și studiilor necesare pentru un pr
 pubDate: 2026-09-18
 updatedDate: 2026-11-12
 category: "Ghiduri"
-image: "/img/projects/ANINOASA.jpg"
-imageAlt: "Modernizare drumuri de interes local"
+image: "/img/blog/cover-documente-necesare-modernizare-drum-comunal.webp"
+imageAlt: "Ilustrație: drum comunal cu șanțuri și lista documentelor necesare"
 keywords: ["modernizare drum comunal", "documente autorizatie drum", "studiu geotehnic drum", "certificat urbanism drum"]
 ---
 
@@ -96,7 +96,7 @@ Proiectarea propriu-zisă e partea predictibilă. Documentele din jurul ei decid
 
 Lucrăm constant cu primării și consilii județene pe exact tipul ăsta de proiecte, așa că știm unde se blochează de obicei.
 
-Coordonăm studiile de teren printr-o rețea de colaboratori autorizați, într-un singur contract, ca să nu gestionezi tu separat fiecare prestator. Elaborăm documentația completă: pentru Comuna Cozieni, județul Buzău, am proiectat 13 drumuri locale și comunale însumând 10,35 km, într-o zonă de deal unde tratarea unitară a scurgerii apelor a fost elementul decisiv. Pentru Comuna Aninoasa, județul Dâmbovița, 6 străzi locale pe 2,20 km, cu DALI, documentație pentru autorizare și proiect tehnic de execuție.
+Coordonăm studiile de teren printr-o rețea de colaboratori autorizați, într-un singur contract, ca să nu gestionezi tu separat fiecare prestator. Elaborăm documentația completă, de la expertiză și DALI până la documentația pentru autorizare și proiectul tehnic. La o rețea de drumuri de deal, scurgerea apelor se tratează unitar, pe toată rețeaua. Altfel, apa scoasă de pe un drum ajunge pe următorul. Am proiectat astfel de rețele de drumuri comunale și străzi locale.
 
 Întocmim și documentațiile pentru avizele din certificatul de urbanism și urmărim parcursul lor, fiindcă acolo se pierde în practică cel mai mult timp. Iar pe durata execuției asigurăm asistența tehnică.
 

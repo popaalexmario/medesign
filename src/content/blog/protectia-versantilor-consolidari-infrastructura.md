@@ -3,8 +3,14 @@ title: "Protecția versanților: cum se apără drumurile de alunecări"
 description: "Căderi de piatră, alunecări și eroziune afectează tot mai multe drumuri. Soluțiile de consolidare și noile cerințe de reziliență din CATUC."
 pubDate: 2026-10-08
 category: "Tehnic"
-image: "/img/projects/dn7.webp"
-imageAlt: "Lucrări de protecție a versanților pe un drum național"
+image: "/img/blog/foto/plasa-retinere-versant.webp"
+imageAlt: "Barieră de reținere a căderilor de piatră în lungul unui drum de pădure"
+imageCredit:
+  caption: "Barieră de reținere a căderilor de piatră, Götzis, Austria."
+  author: "Asurnipal"
+  source: "https://commons.wikimedia.org/wiki/File:Goetzis-Balittaweg-rockfall_catchment_fence-01ASD.jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 keywords: ["protectie versanti", "consolidare taluz", "zid de sprijin", "alunecare de teren", "caderi de piatra", "reziliența constructiilor"]
 ---
 
@@ -29,10 +35,6 @@ O alunecare progresivă dă semne. Desprinderea de material din versant nu dă n
 Pe sectoarele care traversează defilee sau zone cu versanți stâncoși, materialul ajunge direct pe carosabil. Nu vorbim doar de pagube materiale. Vorbim de accidente cu vătămări corporale grave.
 
 Pentru administratorul drumului mai există o dimensiune, una de răspundere. Un sector cu istoric cunoscut de căderi, pentru care nu s-a luat nicio măsură, e greu de explicat după ce s-a întâmplat ceva.
-
-![Barieră de reținere a căderilor de piatră în lungul unui drum de pădure](/img/blog/foto/plasa-retinere-versant.webp)
-
-*Barieră de reținere a căderilor de piatră, Götzis, Austria. Foto: [Asurnipal](https://commons.wikimedia.org/wiki/File:Goetzis-Balittaweg-rockfall_catchment_fence-01ASD.jpg), licență [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Wikimedia Commons.*
 
 ## Ce aduce CATUC
 
@@ -72,19 +74,11 @@ O consolidare proiectată fără investigații e o presupunere scumpă.
 
 Pentru intervențiile la construcții existente, CATUC prevede elaborarea studiilor diagnostic și a celor de specialitate, expertiza tehnică și, după caz, altele în funcție de obiectiv.
 
-![Utilaj care lucrează la protecția unui versant stâncos lângă carosabilul DN7](/img/blog/foto/dn7-versanti-lucrari.webp)
+## Versantul și drumul sunt un singur proiect
 
-*Lucrări de protecție a versanților pe DN7, în defileul Oltului.*
+Soluția se adaptează pe fiecare sector, după configurația versantului și mecanismul de desprindere. Pe același defileu pot fi necesare soluții diferite. La maluri, consolidarea, partea hidrotehnică și amenajarea spațiului public se tratează împreună. Avem experiență în proiectarea unor lucrări similare, de la versanți stâncoși la maluri și terasamente de drum.
 
-## Ce am lucrat
-
-Pe **DN 7, în județul Vâlcea**, am elaborat proiectul tehnic de execuție și asigurăm asistența tehnică pentru patru sectoare: km 198+200–207+000, km 216+000–219+000, km 224+000–227+300 și km 228+000–233+200, în zona Lotrișor. Sectoare de drum național unde materialul desprins din versanți ajunge pe carosabil și pune în pericol circulația. Soluțiile au trebuit adaptate pe fiecare sector, după configurația versantului și mecanismul de desprindere.
-
-La **Bughea de Jos, județul Argeș**, infrastructura verde-albastră a însemnat amenajarea malurilor cu ziduri de sprijin, trotuare și pasarele pentru continuitatea circulației. Consolidarea malurilor, componenta hidrotehnică și amenajarea spațiului public s-au tratat împreună.
-
-Pe **DJ 101S, în Prahova**, consolidările de terasament au făcut parte din modernizarea a 12,122 km de drum județean, alături de două poduri. La **Craiova**, consolidările au intrat în proiectul de închidere a inelului de trafic din zona de sud, care a inclus și casetarea canalului Craiovița pe 1.800 ml.
-
-Observația care se repetă: consolidările nu se pot trata separat de drum. Un proiect care modernizează carosabilul fără să atace instabilitatea versantului de alături amână problema, n-o rezolvă. De aceea, în documentațiile noastre, drumul, lucrările de artă și consolidările sunt părți din aceeași soluție.
+Consolidările nu se pot trata separat de drum. Un proiect care modernizează carosabilul fără să atace instabilitatea versantului de alături amână problema, n-o rezolvă. De aceea, în documentațiile noastre, drumul, lucrările de artă și consolidările sunt părți din aceeași soluție.
 
 ## De ce merită bugetul
 

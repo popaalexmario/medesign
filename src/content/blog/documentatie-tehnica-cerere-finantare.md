@@ -3,8 +3,8 @@ title: "Ce documentație tehnică cere un dosar de finanțare"
 description: "Unde se blochează dosarele din motive tehnice, ce trebuie pregătit înainte de depunere și ce se poate rezolva după semnarea contractului."
 pubDate: 2026-10-25
 category: "Ghiduri"
-image: "/img/projects/CRAIOVA.png"
-imageAlt: "Plan de situație pentru un proiect de infrastructură finanțat"
+image: "/img/blog/cover-documentatie-tehnica-cerere-finantare.webp"
+imageAlt: "Ilustrație: dosar cu piese desenate, deviz și termen limită"
 keywords: ["dosar finantare infrastructura", "documentatie cerere finantare", "studiu de fezabilitate finantare", "indicatori tehnico-economici"]
 ---
 
@@ -36,7 +36,7 @@ Distincția contează la buget: cheltuielile din faza de proiect tehnic sunt, î
 
 ## Unde cad dosarele
 
-Din ce am văzut la proiectele la care am lucrat, motivele se repetă.
+Motivele se repetă de la o sesiune la alta.
 
 Cel mai frecvent, încadrarea greșită a documentației: un obiectiv tratat ca investiție nouă deși se intervine pe ceva existent, sau invers. Se descoperă la evaluare și înseamnă reluarea documentației, adică sesiunea pierdută.
 
@@ -56,12 +56,8 @@ Al treilea: continuitatea. Dacă proiectul prinde finanțare, documentația treb
 
 ## Cum lucrăm
 
-Am elaborat documentații pentru obiective finanțate din fonduri europene și din programe naționale. Studiul de fezabilitate pe care l-am făcut pentru pasajul „Clubul Văcarilor" a stat la baza unei investiții de 99,46 milioane lei prin PNRR, Componenta 4, recepționată în iulie 2026.
+Întâi verificăm încadrarea și ce studii există deja. Apoi stabilim cu consultantul ce trebuie să fie gata la depunere și ce poate veni după. Calendarul se scrie de la termenul sesiunii înapoi. Avem experiență cu documentații pentru obiective finanțate din fonduri europene și din programe naționale.
 
 Despre cum colaborăm cu consultanții, pe [pagina de colaborări](/colaborari#consultanti).
 
 Dacă pregătești un dosar și ai nevoie de documentație până la o dată fixă, [spune-ne despre ce obiectiv e vorba](/contact).
-
----
-
-**Surse.** Datele despre pasajul „Clubul Văcarilor" (valoare totală, sursă de finanțare, dată de recepție) provin din [comunicatul de presă de finalizare publicat de Municipiul Baia Mare](https://www.baiamare.ro/Baiamare/Proiecte%20noi/PNRR/Pasaj%20Clubul%20Vacarilor/Comunicat_de_presa_finalizare_proiect_Pasaj_ClubulVacarilor.pdf).

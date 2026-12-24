@@ -61,9 +61,9 @@ Normativul NP 124:2010 privind proiectarea geotehnică a lucrărilor de susține
 
 Am scris separat despre [protecția versanților](/blog/protectia-versantilor-consolidari-infrastructura), unde instabilitatea e problema principală și zidul e doar una dintre unelte.
 
-## Unde am folosit ce
+## Zidul nu se proiectează singur
 
-La Bughea de Jos, în Argeș, malurile au fost amenajate cu ziduri de sprijin, corelate cu cotele impuse de regimul apelor și cu pasarelele de traversare ([proiectul](/portofoliu/bughea-de-jos-arges)). Pe DJ 101S, în Prahova, consolidările de terasament s-au proiectat împreună cu drumul și podurile, ca să nu rezulte lucrări care nu se racordează ([proiectul](/portofoliu/dj101s-prahova)).
+Pe un mal, cota zidului pornește de la regimul apelor și trebuie corelată cu traversările. Pe un drum, zidul se proiectează împreună cu terasamentul și podurile, ca lucrările să se racordeze între ele. Am proiectat ziduri și consolidări în ambele situații.
 
 Detalii despre serviciu pe pagina de [lucrări de sprijin și consolidări](/servicii/lucrari-consolidare).
 

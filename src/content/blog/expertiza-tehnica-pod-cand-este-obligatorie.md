@@ -4,8 +4,8 @@ description: "Expertiza tehnică la poduri: când o cere legea, ce conține, cin
 pubDate: 2026-10-20
 updatedDate: 2026-11-12
 category: "Tehnic"
-image: "/img/projects/POD%20LUGOJ.jpg"
-imageAlt: "Pod de Fier din Lugoj, structură metalică supusă expertizei tehnice"
+image: "/img/blog/cover-expertiza-tehnica-pod-cand-este-obligatorie.webp"
+imageAlt: "Ilustrație: pod cu fisuri marcate și puncte de investigare"
 keywords: ["expertiza tehnica pod", "reabilitare pod", "consolidare pod", "stare tehnica pod", "expert tehnic atestat"]
 ---
 
@@ -83,19 +83,9 @@ Nu e un impediment. Expertiza se face pe relevare efectivă și investigații î
 
 La podurile clasate ca monument istoric apar în plus cerințe de avizare și restricții privind soluțiile admisibile. Iar expertiza o poate face numai un expert atestat suplimentar în protejarea monumentelor istorice (art. 436 alin. (2) din CATUC). De luat în calcul de la început, nu când ai terminat proiectul. Detalii în articolul despre [podurile monument istoric](/blog/poduri-monument-istoric-interventii).
 
-![Podul de Fier peste Râul Timiș din Lugoj, vedere laterală](/img/blog/foto/lugoj-pod-fier-lateral.webp)
+## Experiența noastră
 
-*Podul de Fier din Lugoj, structură metalică din 1902.*
-
-## Ce am lucrat
-
-Am elaborat documentații de intervenție pentru structuri de vechimi și tipuri foarte diferite, inclusiv în situațiile dificile de mai sus.
-
-La Podul de Fier peste Râul Timiș din Lugoj, grindă cu zăbrele parabolică de 64,00 m construită în 1902 și clasată ca monument istoric, am făcut DALI, documentația pentru autorizare și proiectul tehnic de execuție, pornind de la relevarea efectivă a structurii.
-
-La podul de pe strada Gladiolelor din Sibiu, reparație capitală la o structură tot cu statut de monument, soluțiile au trebuit corelate cu cerințele de patrimoniu.
-
-Iar la podul suspendat peste brațul Gogoșu, pentru Hidroelectrica SA, Sucursala Hidrocentrale Porțile de Fier, am făcut expertiza tehnică și documentația de avizare a lucrărilor de intervenție.
+Am elaborat documentații de intervenție pentru poduri de vechimi și tipuri foarte diferite, de la structuri metalice vechi de peste un secol la structuri suspendate, inclusiv poduri clasate.
 
 Coordonăm expertiza prin experți atestați, elaborăm documentația de intervenție și proiectul tehnic, și asigurăm asistența tehnică pe durata lucrărilor, ca să nu gestionezi tu fiecare etapă separat.
 
