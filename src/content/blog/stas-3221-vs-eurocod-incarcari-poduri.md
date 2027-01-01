@@ -19,7 +19,7 @@ Lucrările de artă de pe rețeaua de drumuri naționale din România au fost pr
 
 Standardul a fost **anulat la 31 iulie 2018**, potrivit catalogului ASRO.
 
-Între timp, din 2010, în România s-au introdus Eurocodurile, cu aplicabilitate la podurile noi. Acestea se proiectează la încărcările și grupările de acțiuni din noile standarde, în principal SR EN 1991-2 pentru acțiunile din trafic.
+Între timp, din 2010, în România s-au introdus Eurocodurile, cu aplicabilitate la podurile noi. Acestea se proiectează la încărcările și grupările de acțiuni din noile standarde, în principal SR EN 1991-2 pentru acțiunile din trafic. Ediția din 2004 coexistă cu cea nouă, SR EN 1991-2:2024, până la 30 martie 2028.
 
 ## Problema
 

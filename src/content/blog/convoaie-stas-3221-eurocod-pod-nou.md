@@ -2,6 +2,7 @@
 title: "De la A30 și V80 la Eurocod: cum se încarcă un pod nou"
 description: "Ce conțineau convoaiele din STAS 3221-86 și ce stabilește anexa națională a SR EN 1991-2 pentru podurile noi: factori α, LM2, frânare, terasamente, pasarele."
 pubDate: 2026-12-17
+updatedDate: 2027-01-01
 category: "Tehnic"
 image: "/img/blog/cover-convoaie-stas-3221-eurocod-pod-nou.webp"
 imageAlt: "Ilustrație: pod cu grindă peste o vale, cu un șir de autocamioane și săgeți de încărcare"
@@ -33,6 +34,8 @@ Convoaiele excepționale, EA până la ED, erau trailere de 1.200 până la 2.40
 ## Ce se folosește azi la un pod nou
 
 Podurile noi se proiectează după SR EN 1991-2, acțiuni din trafic la poduri, împreună cu anexa națională **SR EN 1991-2:2004/NB:2006**. Anexa se aplică numai împreună cu standardul și acoperă încărcările din trafic rutier, din pietoni și din trafic feroviar pentru poduri noi, cu culei, pile, ziduri întoarse și fundații.
+
+Între timp a apărut și ediția nouă, SR EN 1991-2:2024. În catalogul ASRO, cea din 2004 e încă în vigoare, cu data de anulare 30 martie 2028, deci până atunci coexistă. Valorile de mai jos sunt cele din ediția 2004 cu anexa ei națională. Proiectul trebuie să spună pe care ediție se bazează, iar cele două nu se amestecă. Alte schimbări de acest fel sunt în articolul despre [standardele noi din infrastructură](/blog/standarde-noi-infrastructura-5-10-ani).
 
 Modelele de încărcare sunt în standard. Anexa națională stabilește cum se aplică în România. Câteva alegeri contează direct în proiect:
 

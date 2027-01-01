@@ -197,6 +197,12 @@ eroare se vede.
   sau pante cu potențial de alunecare; art. 299 alin. (2) lit. b) pct. 4 ziduri în interiorul proprietății.
   NP 124: greutate din beton până la 6 m; cornier H/24 (min 25 cm), talpă H/3–H/2 (fig. VI.1); piloți cu
   interdistanțe în consolă sub 5 m, rezemat 4–20 m (tab. VII-2, VII-3), nu sub apa subterană.
+- Norme noi (verificate 01.01.2027): RTC 16-2026 și RTC 17-2026 (Ordinul MDLPA 1092/2026, M. Of. 843/06.10.2026, în vigoare la 30 de zile;
+  înlocuiesc C 29-1985, C 168-1980, C 169-1988 ș.a.; exceptări la art. 3). P 130-2025 (Ordinul 770/2025, M. Of. 568/19.06.2025).
+  P 100-1/2025 (Ordinul 1539/2026, M. Of. 1042 bis/21.12.2026): doar clădiri, obligatoriu după 24 de luni. Ordinul 1668/2023: accese și
+  amplasări la drumuri de interes național. AND 616-2022 marcaje, AND 620-2024 gol tehnologic, AND 514-2022, AND 523-2022, ghid 2+1 (M. Of. 482/2024).
+  Ordinul 1296/2017 modificat prin 26/2020, 213/2022, 612/2026. SR EN 1991-2:2024 coexistă cu ediția 2004 până la 30.03.2028 (catalog ASRO);
+  SR EN 1992-1-1:2024 are NA:2025. Reglementările tehnice sunt obligatorii: CATUC art. 377 alin. (3).
 - STAS 3221-86 anulat 31.07.2018. Pentru poduri existente se aplică
   Metodologia din 20.09.2022 (M. Of. nr. 988 bis): convoaie vechi clasa E +
   verificare după Eurocoduri.
@@ -330,7 +336,7 @@ Logoul CNAIR e emblema de pe andnet.ro (domeniul cnair.ro e al altei firme!).
 - Recomandări de la beneficiari (Lugoj, Craiova, Cozieni) — cel mai mare câștig
   de conversie disponibil.
 - Codul poștal al sediului, pentru schema LocalBusiness.
-- Articole programate până la 08.01.2027. Seria a doua (27.11–03.12): teren fără acces/servitute,
+- Articole programate până la 09.01.2027 (09.01: standarde noi în 5 și 10 ani). Seria a doua (27.11–03.12): teren fără acces/servitute,
   ridicare topografică, documentații complementare din CU, expertiza vecinătăților,
   organizarea de șantier, recepția. Seria a treia (04.12–10.12): hale peste 1.000 mp
   (art. 406), branșamente prin drum (art. 267), faze determinante, as-built,
